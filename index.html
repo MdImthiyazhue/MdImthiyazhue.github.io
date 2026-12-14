@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F5F1E6" />
+  <meta name="description"
+    content="Mohamed Imthiyas A is an AI and Data Science undergraduate in Chennai who builds machine learning products end to end and researches explainable and trustworthy language models." />
+  <meta property="og:title" content="Mohamed Imthiyas A · AI and Data Science" />
+  <meta property="og:description"
+    content="AI and Data Science undergraduate in Chennai who builds machine learning products end to end, and author of an IEEE Xplore paper on explainable sentiment analysis." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Mohamed Imthiyas A · AI and Data Science</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F5A41'/%3E%3Cpath d='M17 45V19h6l9 14 9-14h6v26h-6V30l-9 13-9-13v15z' fill='%23F5F1E6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip-link button-sm" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="#home" aria-label="Mohamed Imthiyas, back to top">
+      <span class="brand-mark button-sm">MI</span>
+      <span class="brand-name title-4">Mohamed Imthiyas</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="title-4" href="#about">About</a>
+      <a class="title-4" href="#work">Work</a>
+      <a class="title-4" href="#research">Research</a>
+      <a class="title-4" href="#experience">Experience</a>
+      <a class="title-4" href="#toolkit">Toolkit</a>
+      <a class="title-4 nav-album" href="album.html"><i class="ph ph-book-open" aria-hidden="true"></i>Album</a>
+    </nav>
+    <a class="btn btn-primary btn-small button-sm nav-cta magnetic" href="#contact">Let's talk <i
+        class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="mobileMenu"><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a class="heading-4" href="#about">About</a>
+      <a class="heading-4" href="#work">Work</a>
+      <a class="heading-4" href="#research">Research</a>
+      <a class="heading-4" href="#experience">Experience</a>
+      <a class="heading-4" href="#toolkit">Toolkit</a>
+      <a class="heading-4" href="album.html">The album</a>
+      <a class="heading-4" href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <canvas class="scene" id="scene" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="heading-1 hero-title">
+            <span class="line line-name"><span style="--d:80ms">Mohamed Imthiyas</span></span>
+            <span class="line"><span style="--d:160ms">From raw data to</span></span>
+            <span class="line"><span style="--d:240ms">decisions people trust.</span></span>
+          </h1>
+          <p class="body-3 hero-sub hero-fade" style="--d:360ms">AI and Data Science undergraduate in Chennai. I build
+            machine learning products end to end, from feature pipelines and models to tested, deployed web
+            applications, and I research how language models reason and how their outputs can be explained.</p>
+          <div class="hero-actions hero-fade" style="--d:440ms">
+            <a class="btn btn-primary button-md magnetic" href="#work">View selected work <i class="ph ph-arrow-down"
+                aria-hidden="true"></i></a>
+            <a class="link-quiet button-md" href="album.html"><i class="ph ph-book-open" aria-hidden="true"></i>Open the
+              album</a>
+          </div>
+          <ul class="hero-proof hero-fade" style="--d:520ms">
+            <li class="caption-1"><i class="ph ph-stack" aria-hidden="true"></i>Three AI products, built end to end</li>
+            <li class="caption-1"><i class="ph ph-seal-check" aria-hidden="true"></i>Published on IEEE Xplore</li>
+            <li class="caption-1"><i class="ph ph-graduation-cap" aria-hidden="true"></i>CGPA 9.4 / 10</li>
+          </ul>
+        </div>
+
+        <div class="portrait-stage" id="portraitStage">
+          <div class="portrait-enter">
+            <div class="portrait-card tilt" data-tilt="10">
+              <div class="portrait-img">
+                <img src="assets/profile.jpg" width="1086" height="1448"
+                  alt="Mohamed Imthiyas in a black suit, standing against a wooden wall" />
+              </div>
+              <div class="portrait-caption">
+                <span class="title-4">Mohamed Imthiyas A</span>
+                <span class="caption-4">AI and Data Science</span>
+              </div>
+              <div class="chip chip-a caption-3"><i class="ph ph-brain" aria-hidden="true"></i>Applied ML</div>
+              <div class="chip chip-b caption-3"><i class="ph ph-article" aria-hidden="true"></i>IEEE published</div>
+              <div class="chip chip-c caption-3"><i class="ph ph-graduation-cap" aria-hidden="true"></i>Class of 2028
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <section class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track title-3" aria-hidden="true">
+        <span>Applied machine learning</span><b></b><span>Explainable AI</span><b></b><span>LLM evaluation</span><b></b><span>Full
+          stack engineering</span><b></b><span>Data science</span><b></b><span>Research</span><b></b>
+        <span>Applied machine learning</span><b></b><span>Explainable AI</span><b></b><span>LLM evaluation</span><b></b><span>Full
+          stack engineering</span><b></b><span>Data science</span><b></b><span>Research</span><b></b>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="section-tag caption-3">01 · About</p>
+            <h2 class="heading-2 split">Useful AI, and the reasons it works.</h2>
+          </div>
+          <div class="about-copy reveal" style="--d:120ms">
+            <p class="title-1">I'm a third year B.Tech student in Artificial Intelligence and Data Science at B.S. Abdur
+              Rahman Crescent Institute of Science and Technology, Chennai.</p>
+            <p class="body-3">My work has two sides. As an engineer I build full stack AI applications: React and
+              TypeScript interfaces, Flask APIs, MySQL schemas and the machine learning that runs behind them. As a
+              researcher I study explainability and evaluation, asking whether a model's output can be trusted and
+              explained.</p>
+            <p class="body-3">I care about honest results. When I report a model, I report its limits next to its
+              scores, and I would rather ship a smaller system that is tested than a larger one that is not.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="reveal">
+            <div class="stat tilt" data-tilt="8">
+              <strong class="heading-2"><span data-count="9.4" data-decimals="1">9.4</span><small class="title-1"> /
+                  10</small></strong>
+              <span class="caption-1">CGPA, fifth semester</span>
+            </div>
+          </div>
+          <div class="reveal" style="--d:80ms">
+            <div class="stat tilt" data-tilt="8">
+              <strong class="heading-2"><span data-count="62894" data-decimals="0" data-group>62,894</span></strong>
+              <span class="caption-1">Orders scored by the LogiPredict model</span>
+            </div>
+          </div>
+          <div class="reveal" style="--d:160ms">
+            <div class="stat tilt" data-tilt="8">
+              <strong class="heading-2"><span data-count="174" data-decimals="0">174</span></strong>
+              <span class="caption-1">Automated backend tests passing on Stratix</span>
+            </div>
+          </div>
+          <div class="reveal" style="--d:240ms">
+            <div class="stat tilt" data-tilt="8">
+              <strong class="heading-2"><span data-count="2028" data-decimals="0">2028</span></strong>
+              <span class="caption-1">Expected graduation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="news reveal">
+          <p class="caption-3 news-label">Highlights</p>
+          <ul>
+            <li>
+              <span class="news-kind caption-3"><i class="ph ph-rocket-launch" aria-hidden="true"></i>Project</span>
+              <p class="body-6">Released <strong>LogiPredict AI</strong>, which predicts late deliveries before
+                dispatch and answers questions about shipments with cited sources.</p>
+            </li>
+            <li>
+              <span class="news-kind caption-3"><i class="ph ph-article" aria-hidden="true"></i>Publication</span>
+              <p class="body-6">Paper on explainable, aspect aware sentiment analysis published in the
+                <strong>ICETCI 2026</strong> proceedings on IEEE Xplore.</p>
+            </li>
+            <li>
+              <span class="news-kind caption-3"><i class="ph ph-presentation-chart" aria-hidden="true"></i>Talk</span>
+              <p class="body-6">Presented <strong>AwareScore</strong>, an LLM evaluation framework, at the AI Summit on
+                Industry 5.0 2026.</p>
+            </li>
+            <li>
+              <span class="news-kind caption-3"><i class="ph ph-scan" aria-hidden="true"></i>Project</span>
+              <p class="body-6">Rebuilt the <strong>Authenticity Validator</strong>, which checks academic
+                certificates against the issuing institution's own records.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAGLINE REVEAL -->
+    <section class="tagline" aria-label="Approach">
+      <div class="container">
+        <p class="heading-3 tagline-text" id="tagline">Curiosity is the starting point. Engineering is how I explore
+          it. I think deeply, build deliberately and let the evidence decide.</p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <p class="section-tag caption-3">02 · Selected work</p>
+            <h2 class="heading-2 split">Ideas made tangible.</h2>
+          </div>
+          <p class="body-3">Projects across applied machine learning, full stack engineering and research. Each one has
+            a complete write up, with screenshots and diagrams, in the album.</p>
+        </div>
+
+        <div class="reveal">
+          <article class="featured">
+            <div class="project-visual" id="dashStage">
+              <figure class="browser" id="dash">
+                <div class="browser-bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span class="caption-5">stratix intelligence · executive dashboard</span>
+                </div>
+                <div class="browser-shot">
+                  <img src="assets/album/stratix-dashboard.jpg" width="1500" height="1302" loading="lazy"
+                    alt="Stratix Intelligence executive dashboard with recommended customer actions, revenue, churn rate and a customer risk breakdown" />
+                </div>
+              </figure>
+              <div class="float-chip fc-a caption-3" aria-hidden="true"><i class="ph ph-shield-check"></i>672 customers
+                flagged high or critical</div>
+              <div class="float-chip fc-b caption-3" aria-hidden="true"><i class="ph ph-test-tube"></i>174 tests
+                passing</div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="caption-3">01 · Full stack AI platform · Internship</span>
+                <span class="status caption-3"><i></i>Deployed</span>
+              </div>
+              <h3 class="heading-3">Stratix Intelligence</h3>
+              <p class="body-3">A multi tenant customer intelligence and retention platform I built during the InnoTrack
+                internship at Innolift Ventures. It brings customers, orders, sessions and reviews into one workspace,
+                scores churn risk with a calibrated model and suggests a next best action for every customer.</p>
+              <dl class="metrics">
+                <div><dt class="caption-5">Engineered features</dt><dd class="heading-5">39</dd></div>
+                <div><dt class="caption-5">Customers modelled</dt><dd class="heading-5">10,000</dd></div>
+                <div><dt class="caption-5">Tests passing</dt><dd class="heading-5">174</dd></div>
+                <div><dt class="caption-5">Languages</dt><dd class="heading-5">3</dd></div>
+              </dl>
+              <p class="stack caption-3">React 19 · TypeScript · Flask · MySQL 8 · scikit learn · Render</p>
+              <div class="project-actions">
+                <a class="btn btn-primary button-md magnetic" href="album.html#stratix">Read the case study <i
+                    class="ph ph-book-open" aria-hidden="true"></i></a>
+                <a class="link-quiet button-md" href="https://github.com/MdImthiyazhue/Stratix-Intelligence"
+                  target="_blank" rel="noreferrer">Repository <i class="ph ph-arrow-up-right"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <article class="featured featured-flip">
+            <div class="project-visual">
+              <figure class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span class="caption-5">logipredict ai · risk assessment</span>
+                </div>
+                <div class="browser-shot browser-shot-wide">
+                  <img src="assets/album/logi-risk.jpg" width="1360" height="850" loading="lazy"
+                    alt="LogiPredict risk assessment: an order's delay probability of 97.3 percent, with the factors that raise and lower it" />
+                </div>
+              </figure>
+              <div class="float-chip fc-a caption-3" aria-hidden="true"><i class="ph ph-chart-line-up"></i>ROC AUC 0.779
+                on unseen orders</div>
+              <div class="float-chip fc-b caption-3" aria-hidden="true"><i class="ph ph-quotes"></i>Every answer cites
+                its sources</div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="caption-3">02 · Machine learning and AI assistant</span>
+                <span class="status caption-3"><i></i>Open source</span>
+              </div>
+              <h3 class="heading-3">LogiPredict AI</h3>
+              <p class="body-3">Predicts which orders will arrive late before they leave the warehouse. It scores an
+                order the moment it is placed, shows what drives the risk, and answers questions about shipments in
+                plain English with its sources cited.</p>
+              <dl class="metrics">
+                <div><dt class="caption-5">Orders in the app</dt><dd class="heading-5">62,894</dd></div>
+                <div><dt class="caption-5">Unseen test orders</dt><dd class="heading-5">13,068</dd></div>
+                <div><dt class="caption-5">Models compared</dt><dd class="heading-5">5</dd></div>
+                <div><dt class="caption-5">Assistant tools</dt><dd class="heading-5">7</dd></div>
+              </dl>
+              <p class="stack caption-3">CatBoost · FastAPI · React · TypeScript · LangGraph · Chroma</p>
+              <div class="project-actions">
+                <a class="btn btn-primary button-md magnetic" href="album.html#logipredict">Read the case study <i
+                    class="ph ph-book-open" aria-hidden="true"></i></a>
+                <a class="link-quiet button-md" href="https://github.com/MdImthiyazhue/LogiPredict-AI" target="_blank"
+                  rel="noreferrer">Repository <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-grid">
+          <div class="reveal">
+            <article class="project-card tilt" data-tilt="6">
+              <div class="project-top">
+                <span class="caption-3">03 · LLM evaluation research</span>
+                <i class="ph ph-brain project-icon" aria-hidden="true"></i>
+              </div>
+              <div class="visual visual-orbit" aria-hidden="true">
+                <div class="ring ring-a"></div>
+                <div class="ring ring-b"></div>
+                <div class="ring ring-c"></div>
+                <div class="orbit-core button-md">A</div>
+              </div>
+              <h3 class="heading-5">AwareScore</h3>
+              <p class="body-3">A framework for evaluating situational reasoning, affective inference and self
+                referential consistency in large language models.</p>
+              <p class="stack caption-3">LLM evaluation · NLP · Research</p>
+              <div class="card-foot">
+                <span class="caption-4">Presented · AI Summit on Industry 5.0 2026</span>
+                <a class="link-quiet button-sm" href="album.html#awarescore">Album <i class="ph ph-arrow-up-right"
+                    aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="reveal" style="--d:120ms">
+            <article class="project-card tilt" data-tilt="6">
+              <div class="project-top">
+                <span class="caption-3">04 · Document verification</span>
+                <i class="ph ph-scan project-icon" aria-hidden="true"></i>
+              </div>
+              <div class="visual visual-doc" aria-hidden="true">
+                <div class="sheet">
+                  <div class="sheet-seal"><i class="ph ph-check"></i></div>
+                  <i></i><i></i><i></i>
+                  <span class="sheet-stamp caption-3">Verified</span>
+                  <div class="scanline"></div>
+                </div>
+              </div>
+              <h3 class="heading-5">Authenticity Validator</h3>
+              <p class="body-3">Checks academic certificates against the issuing institution's own records. It reads
+                PDFs, scans and phone photos with OCR, verifies signed QR codes, and keeps a tamper evident registry.</p>
+              <p class="stack caption-3">Python · FastAPI · RapidOCR · OpenCV · React</p>
+              <div class="card-foot">
+                <a class="link-quiet button-sm" href="https://github.com/MdImthiyazhue/Authenticity-Validator"
+                  target="_blank" rel="noreferrer">Repository <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="link-quiet button-sm" href="album.html#validator">Album <i class="ph ph-arrow-up-right"
+                    aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="coming">
+            <p class="caption-3">Currently building</p>
+            <ul class="tags">
+              <li class="caption-1">F1 strategy simulation</li>
+            </ul>
+            <p class="caption-2">A full write up will be added once its repository and demo are published.</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <a class="album-band" href="album.html">
+            <div class="mini-album" aria-hidden="true">
+              <span class="mini-pages"></span>
+              <span class="mini-cover"><span class="mini-title">Works</span><span class="mini-sub">2024 to
+                  2026</span></span>
+            </div>
+            <div class="album-band-copy">
+              <p class="caption-3">The album</p>
+              <h3 class="heading-4">Every project, page by page.</h3>
+              <p class="body-3">Turn through a bound album of my work: screenshots, architecture, results and the
+                honest limits of each project.</p>
+              <span class="btn btn-light button-md">Open the album <i class="ph ph-arrow-right"
+                  aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section section-sand" id="research">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <p class="section-tag caption-3">03 · Research</p>
+            <h2 class="heading-2 split">Understanding the why.</h2>
+          </div>
+          <p class="body-3">I study intelligent systems beyond whether they work: how they behave, what they appear to
+            understand and whether their outputs can be explained to the people who rely on them.</p>
+        </div>
+        <div class="research-list">
+          <div class="reveal">
+            <a class="research-item" href="https://ieeexplore.ieee.org/document/11710297" target="_blank"
+              rel="noreferrer">
+              <span class="research-num title-4">R / 01</span>
+              <div class="research-body">
+                <span class="badge caption-3">Published · ICETCI 2026 · IEEE Xplore</span>
+                <h3 class="heading-6">Explainable Transformer Based Sentiment Analysis for Student Mental Well being
+                  Using Aspect Aware Modeling</h3>
+                <p class="body-6">An explainable sentiment framework built on RoBERTa. Student feedback is paired with
+                  its academic aspect (course content, teaching or extracurricular activities) before classification,
+                  and SHAP and LIME show which words drive each prediction. Against logistic regression and a text only
+                  RoBERTa, it reached the best accuracy (90.95%) and weighted F1 (0.9131), and lifted recall on
+                  neutral feedback from 0.73 to 0.90.</p>
+                <span class="research-cta button-sm">Read on IEEE Xplore</span>
+              </div>
+              <span class="research-arrow"><i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
+            </a>
+          </div>
+          <div class="reveal" style="--d:120ms">
+            <a class="research-item" href="album.html#awarescore">
+              <span class="research-num title-4">R / 02</span>
+              <div class="research-body">
+                <span class="badge caption-3">Abstract presented · AI Summit on Industry 5.0 2026 · AIS 067</span>
+                <h3 class="heading-6">Beyond Simulation: Evaluating Situational and Affective Awareness in Large
+                  Language Models</h3>
+                <p class="body-6">Introduces AwareScore, a framework that examines situational reasoning, affective
+                  inference and self referential consistency in large language models.</p>
+                <span class="research-cta button-sm">See it in the album</span>
+              </div>
+              <span class="research-arrow"><i class="ph ph-book-open" aria-hidden="true"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <p class="section-tag caption-3">04 · Education and experience</p>
+            <h2 class="heading-2 split">The foundation.</h2>
+          </div>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-rail" aria-hidden="true"><span class="timeline-fill"></span></div>
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date caption-3">2024 to 2028</p>
+            <div class="timeline-card">
+              <p class="caption-3 kicker">Undergraduate education</p>
+              <h3 class="heading-5">B.Tech, Artificial Intelligence and Data Science</h3>
+              <p class="title-3 org">B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai</p>
+              <p class="body-3">Fifth semester, with coursework across data structures and algorithms, object oriented
+                programming, database systems, statistics and machine learning.</p>
+              <ul class="tags">
+                <li class="caption-1">CGPA 9.4 / 10</li>
+                <li class="caption-1">Expected 2028</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date caption-3">July to August 2026</p>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <p class="caption-3 kicker">Internship · InnoTrack Internship Program</p>
+                <span class="award caption-3"><i class="ph ph-trophy" aria-hidden="true"></i>Top 1 Performer</span>
+              </div>
+              <h3 class="heading-5">Full Stack AI Developer Intern</h3>
+              <p class="title-3 org">Innolift Ventures Pvt. Ltd.</p>
+              <ul class="bullets body-3">
+                <li>Built Stratix Intelligence, a full stack AI customer intelligence platform with React, Flask and
+                  MySQL.</li>
+                <li>Integrated churn prediction and sentiment models, served from a 39 feature pipeline, into Flask REST
+                  APIs.</li>
+                <li>Designed a multi tenant architecture with data isolation, session based authentication and OTP
+                  verification.</li>
+                <li>Wrote an automated backend suite with 174 passing tests and deployed the platform on Render with
+                  Gunicorn.</li>
+              </ul>
+              <ul class="tags">
+                <li class="caption-1">React</li>
+                <li class="caption-1">TypeScript</li>
+                <li class="caption-1">Flask</li>
+                <li class="caption-1">MySQL</li>
+                <li class="caption-1">scikit learn</li>
+                <li class="caption-1">pytest</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="section section-sand" id="toolkit">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <p class="section-tag caption-3">05 · Toolkit</p>
+            <h2 class="heading-2 split">The tools behind the thinking.</h2>
+          </div>
+        </div>
+        <div class="toolkit-grid">
+          <div class="sphere-wrap reveal">
+            <div class="tag-sphere" id="tagSphere" aria-hidden="true">
+              <span>Python</span><span>SQL</span><span>R</span><span>C++</span><span>TypeScript</span><span>JavaScript</span>
+              <span>scikit learn</span><span>pandas</span><span>NumPy</span><span>PyTorch</span><span>TensorFlow</span><span>Transformers</span>
+              <span>NLP</span><span>LIME</span><span>SHAP</span><span>LangChain</span><span>RAG</span><span>LLM APIs</span>
+              <span>React</span><span>Vite</span><span>Flask</span><span>Node.js</span><span>Express</span><span>MySQL</span>
+              <span>Docker</span><span>Git</span><span>Linux</span><span>Render</span><span>Postman</span><span>Power BI</span>
+            </div>
+          </div>
+          <div class="skill-rows reveal" style="--d:120ms">
+            <div class="skill-row">
+              <span class="caption-3">Languages</span>
+              <p class="title-3">Python · SQL · R · C++ · JavaScript · TypeScript · HTML · CSS</p>
+            </div>
+            <div class="skill-row">
+              <span class="caption-3">AI and machine learning</span>
+              <p class="title-3">scikit learn · pandas · NumPy · PyTorch · TensorFlow · Hugging Face Transformers · NLP
+                · LIME · SHAP · Matplotlib · Seaborn</p>
+            </div>
+            <div class="skill-row">
+              <span class="caption-3">LLM engineering</span>
+              <p class="title-3">LLM APIs · LangChain · RAG · Prompting · LLM evaluation</p>
+            </div>
+            <div class="skill-row">
+              <span class="caption-3">Web and backend</span>
+              <p class="title-3">React · Vite · Node.js · Express · Flask · REST APIs · MySQL · Session auth · OTP</p>
+            </div>
+            <div class="skill-row">
+              <span class="caption-3">Tools and deployment</span>
+              <p class="title-3">Git and GitHub · Docker · Linux · Render · Gunicorn · Postman · Jupyter · Power BI ·
+                Automated testing</p>
+            </div>
+            <div class="skill-row">
+              <span class="caption-3">Foundations</span>
+              <p class="title-3">Data structures and algorithms · OOP · DBMS · Statistics</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs reveal">
+          <div class="certs-head">
+            <p class="caption-3">Certifications</p>
+            <p class="caption-2">Spoken languages: Tamil (native), English (professional)</p>
+          </div>
+          <ul class="cert-grid">
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">Machine Learning with Python:
+                Build Real World ML Models</span><span class="caption-5">IBM · Coursera</span></li>
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">Computer Networks and Network
+                Security</span><span class="caption-5">IBM · Coursera</span></li>
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">Social Network
+                Analysis</span><span class="caption-5">Johns Hopkins University · Coursera</span></li>
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">R Training</span><span
+                class="caption-5">IIT Bombay · Spoken Tutorial</span></li>
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">Linux Training</span><span
+                class="caption-5">IIT Bombay · Spoken Tutorial</span></li>
+            <li><i class="ph ph-certificate" aria-hidden="true"></i><span class="title-4">Advanced C++
+                Training</span><span class="caption-5">IIT Bombay · Spoken Tutorial</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <div class="section-intro reveal">
+          <div>
+            <p class="section-tag caption-3">06 · Outside the build</p>
+            <h2 class="heading-2 split">Curiosity doesn't stop at code.</h2>
+          </div>
+          <p class="body-3">Motorsports and quantum computing keep me curious about systems where precision,
+            uncertainty and decision making matter.</p>
+        </div>
+        <div class="interest-grid">
+          <div class="reveal">
+            <div class="interest tilt" data-tilt="10">
+              <span class="interest-icon"><i class="ph ph-flag-checkered" aria-hidden="true"></i></span>
+              <h3 class="heading-6">Motorsports</h3>
+              <p class="body-6">Race strategy, telemetry and performance analysis. It is where my F1 strategy simulation
+                started.</p>
+            </div>
+          </div>
+          <div class="reveal" style="--d:100ms">
+            <div class="interest tilt" data-tilt="10">
+              <span class="interest-icon"><i class="ph ph-atom" aria-hidden="true"></i></span>
+              <h3 class="heading-6">Quantum computing</h3>
+              <p class="body-6">Hybrid approaches to optimization and decision making under uncertainty.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-tag caption-3">07 · Contact</p>
+        <h2 class="heading-1 split">Let's make<br>something matter.</h2>
+        <p class="body-3 contact-sub">Open to AI engineering internships, research collaborations and thoughtful
+          technical work. Based in Chennai, India.</p>
+        <a class="contact-email heading-5" href="mailto:mohamedimthiyas065@gmail.com">mohamedimthiyas065@gmail.com</a>
+        <div class="contact-actions">
+          <a class="btn btn-light button-md magnetic"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohamedimthiyas065@gmail.com&amp;su=Hello%20Mohamed"
+            target="_blank" rel="noopener noreferrer" aria-label="Send an email in Gmail (opens in a new tab)">Send an email <i
+              class="ph ph-envelope-simple" aria-hidden="true"></i></a>
+          <a class="btn btn-ghost button-md" href="https://github.com/MdImthiyazhue" target="_blank"
+            rel="noreferrer"><i class="ph ph-github-logo" aria-hidden="true"></i>GitHub</a>
+          <a class="btn btn-ghost button-md" href="https://linkedin.com/in/mohamedimthiyas" target="_blank"
+            rel="noreferrer"><i class="ph ph-linkedin-logo" aria-hidden="true"></i>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="nav-brand" href="#home" aria-label="Back to top">
+        <span class="brand-mark button-sm">MI</span>
+        <span class="title-4">Mohamed Imthiyas</span>
+      </a>
+      <span class="caption-2">Designed and built with intention · 2026</span>
+      <div class="footer-links">
+        <a class="link-quiet button-sm" href="album.html">The album</a>
+        <a class="link-quiet button-sm" href="#home">Back to top <i class="ph ph-arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+
+</html>

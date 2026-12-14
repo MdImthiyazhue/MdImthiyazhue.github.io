@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#E8E1D0" />
+  <meta name="description"
+    content="The album: a bound, page turning collection of Mohamed Imthiyas A's work, with screenshots, architecture, results and limits for every project." />
+  <meta property="og:title" content="The album · Mohamed Imthiyas A" />
+  <meta property="og:description" content="Every project, page by page: Stratix Intelligence, an IEEE paper on explainable sentiment analysis, AwareScore and a certificate authenticity validator." />
+  <meta property="og:image" content="assets/album/stratix-dashboard.jpg" />
+  <title>The album · Mohamed Imthiyas A</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F5A41'/%3E%3Cpath d='M17 45V19h6l9 14 9-14h6v26h-6V30l-9 13-9-13v15z' fill='%23F5F1E6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="album.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#desk">Skip to the album</a>
+
+  <header class="topbar">
+    <a class="back" href="index.html"><i class="ph ph-arrow-left" aria-hidden="true"></i><span>Portfolio</span></a>
+    <div class="topbar-title">
+      <span class="tb-kicker">The album</span>
+      <span class="tb-name">Works · 2024 to 2026</span>
+    </div>
+    <nav class="chapters" aria-label="Chapters">
+      <button type="button" data-goto="2">Contents</button>
+      <button type="button" data-goto="3">Stratix</button>
+      <button type="button" data-goto="15">LogiPredict</button>
+      <button type="button" data-goto="21">Paper</button>
+      <button type="button" data-goto="25">AwareScore</button>
+      <button type="button" data-goto="27">Validator</button>
+      <button type="button" data-goto="33">In progress</button>
+    </nav>
+  </header>
+
+  <main class="desk" id="desk">
+    <div class="stage" id="stage">
+      <div class="book-wrap is-front is-intro" id="bookWrap">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="edge edge-l" id="edgeL" aria-hidden="true"></div>
+        <div class="edge edge-r" id="edgeR" aria-hidden="true"></div>
+        <div class="ribbon" aria-hidden="true"></div>
+        <button type="button" class="side-nav side-prev" id="sidePrev" aria-label="Previous page"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+        <button type="button" class="side-nav side-next" id="sideNext" aria-label="Next page"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+
+        <div class="book" id="book">
+
+          <!-- 0 · FRONT COVER -->
+          <div class="page cover cover-front" data-density="hard">
+            <div class="pg">
+              <span class="metal mc-tl"></span><span class="metal mc-tr"></span><span class="metal mc-bl"></span><span class="metal mc-br"></span>
+              <div class="cover-frame">
+                <p class="foil foil-kicker">Mohamed Imthiyas A</p>
+                <div class="cover-window">
+                  <img src="assets/profile.jpg" width="1086" height="1448" alt="" />
+                </div>
+                <h1 class="foil foil-title">Works</h1>
+                <p class="foil foil-sub">Artificial Intelligence and Data Science</p>
+                <p class="foil foil-years">2024 · 2026</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 1 · INSIDE FRONT COVER -->
+          <div class="page endpaper" data-density="hard">
+            <div class="pg">
+              <div class="bookplate">
+                <span class="bp-kicker">Ex libris</span>
+                <span class="bp-mark">MI</span>
+                <span class="bp-name">Mohamed Imthiyas A</span>
+                <span class="bp-line">B.Tech, Artificial Intelligence and Data Science</span>
+                <span class="bp-line">Chennai, India</span>
+              </div>
+              <p class="hand endnote">Turn the pages with the arrow keys or the buttons below the album.
+                Tap any photo to see it full size.</p>
+            </div>
+          </div>
+
+          <!-- 2 · CONTENTS -->
+          <div class="page paper" data-page="contents">
+            <div class="pg">
+              <p class="eyebrow">Contents</p>
+              <h2 class="serif-title">What's inside</h2>
+              <ol class="toc">
+                <li><button type="button" data-goto="3"><span class="toc-n">I</span><span class="toc-t">Stratix Intelligence<small>Customer intelligence and retention platform</small></span><span class="toc-dots"></span><span class="toc-p">3</span></button></li>
+                <li><button type="button" data-goto="15"><span class="toc-n">II</span><span class="toc-t">LogiPredict AI<small>Delivery delay prediction and shipment assistant</small></span><span class="toc-dots"></span><span class="toc-p">15</span></button></li>
+                <li><button type="button" data-goto="21"><span class="toc-n">III</span><span class="toc-t">Explainable sentiment analysis<small>Paper · ICETCI 2026 · IEEE Xplore</small></span><span class="toc-dots"></span><span class="toc-p">21</span></button></li>
+                <li><button type="button" data-goto="25"><span class="toc-n">IV</span><span class="toc-t">AwareScore<small>Evaluating awareness in language models</small></span><span class="toc-dots"></span><span class="toc-p">25</span></button></li>
+                <li><button type="button" data-goto="27"><span class="toc-n">V</span><span class="toc-t">Authenticity Validator<small>Certificate verification against official records</small></span><span class="toc-dots"></span><span class="toc-p">27</span></button></li>
+                <li><button type="button" data-goto="33"><span class="toc-n">VI</span><span class="toc-t">Still developing<small>Work in progress and contact</small></span><span class="toc-dots"></span><span class="toc-p">33</span></button></li>
+              </ol>
+              <p class="hand toc-note">Screenshots come from the applications themselves. Drawn figures are labelled as illustrations.</p>
+              <span class="folio">2</span>
+            </div>
+          </div>
+
+          <!-- 3 · CHAPTER I -->
+          <div class="page paper chapter" data-page="stratix">
+            <div class="pg">
+              <p class="eyebrow">Chapter I</p>
+              <span class="numeral">I</span>
+              <h2 class="serif-title xl">Stratix Intelligence</h2>
+              <p class="lede">An AI powered customer intelligence and retention platform. <em class="hand-inline">See more, grow more.</em></p>
+              <figure class="photo small tilt-r" data-full="assets/album/stratix-splash.jpg"
+                data-cap="The branded splash screen that greets every user before sign in.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: Stratix Intelligence splash screen"><img src="assets/album/stratix-splash.jpg" width="1209" height="559" alt="Stratix Intelligence splash screen with the logo and the tagline See more, grow more" /></button>
+              </figure>
+              <dl class="label-card">
+                <div><dt>Role</dt><dd>Full Stack AI Developer Intern</dd></div>
+                <div><dt>Where</dt><dd>Innolift Ventures, InnoTrack Internship Program</dd></div>
+                <div><dt>When</dt><dd>July to August 2026</dd></div>
+                <div><dt>Stack</dt><dd>React 19, TypeScript, Vite, Flask, MySQL 8, scikit learn, Render</dd></div>
+              </dl>
+              <span class="folio">3</span>
+            </div>
+          </div>
+
+          <!-- 4 · STRATIX OVERVIEW -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · The brief</p>
+              <h3 class="serif-sub">The problem</h3>
+              <p class="body">Retailers keep customer data in spreadsheets, billing systems and review tools. Simple questions go unanswered: which customers are drifting away, why, and what would bring them back? Large analytics suites exist, but they are expensive and slow to set up for a small business.</p>
+              <h3 class="serif-sub">What I built</h3>
+              <p class="body">Stratix brings customers, products, orders, sessions and reviews into one MySQL database and one dashboard. A calibrated model estimates every customer's churn probability, a language pipeline reads their reviews, and a rule based engine turns both into a clear next best action.</p>
+              <ul class="checks">
+                <li>Churn risk in four tiers: Low, Medium, High and Critical</li>
+                <li>Review sentiment: Positive, Neutral or Negative</li>
+                <li>Next best action with its reason, priority and goal</li>
+                <li>Multi tenant: every business sees only its own data</li>
+                <li>Point of sale, inventory, bulk import and reports</li>
+                <li>English, Tamil and Hindi, in light and dark themes</li>
+              </ul>
+              <p class="hand margin-note">It began on day 19 of the internship as a small idea called ShopIQ.</p>
+              <span class="folio">4</span>
+            </div>
+          </div>
+
+          <!-- 5 · DASHBOARD -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Dashboard</p>
+              <figure class="photo tilt-l" data-full="assets/album/stratix-dashboard.jpg"
+                data-cap="Executive dashboard: today's recommended actions, revenue, customers, historical churn and the risk breakdown.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: executive dashboard"><img class="crop-top" src="assets/album/stratix-dashboard.jpg" width="1500" height="1302" decoding="async" alt="Stratix executive dashboard showing recommended customer actions and a risk tier breakdown" /></button>
+                <figcaption class="hand">The first thing an owner sees</figcaption>
+              </figure>
+              <p class="body">The dashboard puts the customers who need attention at the top: 98 critical accounts, 574 win back opportunities, 4,985 loyalty candidates and 5,544 customers with negative feedback to follow up.</p>
+              <p class="body">Risk colours stay the same everywhere in the app: green for low, amber for medium, orange for high and crimson for critical.</p>
+              <span class="folio">5</span>
+            </div>
+          </div>
+
+          <!-- 6 · DIRECTORY -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Customers</p>
+              <figure class="photo tilt-r" data-full="assets/album/stratix-directory.jpg"
+                data-cap="Customer Intelligence Directory with search, risk and segment filters, and a health score for each customer.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: customer directory"><img class="crop-top" src="assets/album/stratix-directory.jpg" width="1500" height="1302" decoding="async" alt="Customer Intelligence Directory listing customers with segment, visits, lifetime spend, risk and health score" /></button>
+                <figcaption class="hand">10,000 customers, one searchable list</figcaption>
+              </figure>
+              <p class="body">The directory pages through every customer with search plus risk and segment filters. Each row shows the segment, store visits, lifetime spend, risk category and a health score out of 100.</p>
+              <p class="body">Behind every row is a 39 feature profile: spending, recency and frequency, discount use, website and mobile sessions, cart behaviour and review history.</p>
+              <span class="folio">6</span>
+            </div>
+          </div>
+
+          <!-- 7 · CUSTOMER DRAWER -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · One customer</p>
+              <figure class="photo tilt-l" data-full="assets/album/stratix-customer.jpg"
+                data-cap="Customer detail drawer: overview, recommended next best action, health score and recent activity.">
+                <span class="tape tape-l"></span><span class="tape tape-r"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: customer detail drawer"><img class="crop-right" src="assets/album/stratix-customer.jpg" width="1500" height="1302" decoding="async" alt="Customer detail drawer recommending a win back action, with a health score of 39 out of 100" /></button>
+                <figcaption class="hand">Every score comes with a reason</figcaption>
+              </figure>
+              <p class="body">Selecting a customer opens a drawer with their lifecycle state, the suggested action, the business goal, the best timing and their health score. Readable indicators explain the score, such as a long period without a purchase.</p>
+              <p class="body">Here, a customer inactive for 373 days is matched to a win back campaign, and an outreach campaign can be prepared in one click.</p>
+              <span class="folio">7</span>
+            </div>
+          </div>
+
+          <!-- 8 · SENTIMENT -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Sentiment</p>
+              <figure class="photo tilt-r" data-full="assets/album/stratix-sentiment.jpg"
+                data-cap="Customer feedback and sentiment analysis, with a live tester for new review text.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: sentiment analysis"><img class="crop-top" src="assets/album/stratix-sentiment.jpg" width="1500" height="1302" decoding="async" alt="Sentiment view showing 11,425 positive, 8,031 neutral and 5,544 negative reviews" /></button>
+                <figcaption class="hand">25,000 reviews, sorted by tone</figcaption>
+              </figure>
+              <p class="body">Reviews are turned into TF IDF features and classified by logistic regression as Positive, Neutral or Negative: 11,425, 8,031 and 5,544 of the 25,000 records.</p>
+              <div class="note-card">
+                <p class="hand">Honest limit</p>
+                <p class="body small">The labels come from star ratings, and the data holds only 15 distinct review texts. This proves the pipeline works end to end, not that it understands real customer language.</p>
+              </div>
+              <span class="folio">8</span>
+            </div>
+          </div>
+
+          <!-- 9 · RETENTION -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Retention</p>
+              <figure class="photo tilt-l" data-full="assets/album/stratix-retention.jpg"
+                data-cap="Retention Hub: customers grouped for follow up, each with a reason, a recommended action and a priority.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: retention hub"><img class="crop-top" src="assets/album/stratix-retention.jpg" width="1500" height="1041" decoding="async" alt="Retention Hub listing at risk customers with recommended actions and priorities" /></button>
+                <figcaption class="hand">From a score to an action</figcaption>
+              </figure>
+              <p class="body">The retention engine is a set of business rules, checked in priority order. When several rules match a customer, the highest priority one wins, and the reason is shown next to the action.</p>
+              <p class="body">I chose rules over a second model on purpose: the data has no history of past interventions and their outcomes, so there was no honest way to predict which action would work.</p>
+              <span class="folio">9</span>
+            </div>
+          </div>
+
+          <!-- 10 · PRODUCTS AND POS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Operations</p>
+              <div class="photo-pair">
+                <figure class="photo tilt-l" data-full="assets/album/stratix-products.jpg"
+                  data-cap="Products and inventory: SKU, barcode, prices, tax rate, stock quantity and stock status.">
+                  <span class="corner tl"></span><span class="corner br"></span>
+                  <button type="button" class="photo-btn" aria-label="Enlarge: products and inventory"><img class="crop-top" src="assets/album/stratix-products.jpg" width="1500" height="1302" decoding="async" alt="Products and inventory table" /></button>
+                  <figcaption class="hand">Inventory</figcaption>
+                </figure>
+                <figure class="photo tilt-r" data-full="assets/album/stratix-pos.jpg"
+                  data-cap="Point of sale: scan or search an item, choose a customer, build the cart and record the sale.">
+                  <span class="corner tr"></span><span class="corner bl"></span>
+                  <button type="button" class="photo-btn" aria-label="Enlarge: point of sale"><img class="crop-top" src="assets/album/stratix-pos.jpg" width="1500" height="1302" decoding="async" alt="Point of sale checkout screen" /></button>
+                  <figcaption class="hand">Checkout</figcaption>
+                </figure>
+              </div>
+              <p class="body">Stratix also runs the shop floor. The catalogue tracks SKU, barcode, selling and cost price, tax rate and stock. The point of sale finds items by barcode or SKU, and every completed sale is stored and searchable in Sales History.</p>
+              <p class="body">Bulk imports of customers, products and transactions are previewed and validated first, then committed as a single transaction, so a bad file never leaves the database half updated.</p>
+              <span class="folio">10</span>
+            </div>
+          </div>
+
+          <!-- 11 · ARCHITECTURE -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Architecture</p>
+              <figure class="photo wide tilt-r" data-full="assets/album/stratix-workflow.jpg"
+                data-cap="Methodology and workflow: from raw business data to retention insights in the React dashboard.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: workflow diagram"><img src="assets/album/stratix-workflow.jpg" width="1440" height="720" decoding="async" alt="Ten step workflow diagram from customer data to the frontend dashboard" /></button>
+              </figure>
+              <figure class="photo wide tilt-l" data-full="assets/album/stratix-schema.jpg"
+                data-cap="Core relational schema. Every table is scoped to a business through business_id.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: database schema"><img src="assets/album/stratix-schema.jpg" width="1224" height="816" decoding="async" alt="Entity relationship diagram of businesses, users, customers, products, reviews, orders and order items" /></button>
+              </figure>
+              <p class="body small">Flask is built through an application factory with ten blueprints, layered into routes, services and data access. The React front end has nine views, thirteen modals and four context providers. A feature contract checks all 39 inputs at training and at prediction, and blocks the churn label from leaking in.</p>
+              <span class="folio">11</span>
+            </div>
+          </div>
+
+          <!-- 12 · RESULTS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Results</p>
+              <figure class="photo wide tilt-l" data-full="assets/album/stratix-deploy.jpg"
+                data-cap="Deployment topology on Render: static React site, Flask web service with both models, and a managed MySQL database.">
+                <span class="corner tl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: deployment topology"><img src="assets/album/stratix-deploy.jpg" width="1379" height="690" decoding="async" alt="Deployment diagram: developer pushes to GitHub, Render builds the React site and the Flask service, connected to MySQL" /></button>
+              </figure>
+              <table class="ledger">
+                <caption class="hand">Churn model on 1,500 held out customers: moderate, and reported as it is</caption>
+                <tbody>
+                  <tr><th scope="row">Model</th><td>Logistic regression, isotonic calibration</td></tr>
+                  <tr><th scope="row">Decision threshold</th><td>0.20</td></tr>
+                  <tr><th scope="row">ROC AUC</th><td>0.69</td></tr>
+                  <tr><th scope="row">Recall on churners</th><td>0.55 (139 of 254)</td></tr>
+                  <tr><th scope="row">Brier score</th><td>0.1322, baseline 0.1407</td></tr>
+                  <tr><th scope="row">Calibration error</th><td>1.44%</td></tr>
+                  <tr><th scope="row">Backend tests</th><td>174 passed, 13 skipped, 0 failed</td></tr>
+                </tbody>
+              </table>
+              <span class="folio">12</span>
+            </div>
+          </div>
+
+          <!-- 13 · ORIGIN -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · How it grew</p>
+              <figure class="photo wide tilt-r" data-full="assets/album/shopiq-hub.jpg"
+                data-cap="ShopIQ, the first front end iteration built in phase three of the internship.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: ShopIQ, the first version"><img src="assets/album/shopiq-hub.jpg" width="1400" height="720" decoding="async" alt="ShopIQ customer intelligence hub, an early version of Stratix" /></button>
+                <figcaption class="hand">ShopIQ, where it started</figcaption>
+              </figure>
+              <ol class="phases">
+                <li><b>1</b><span>Python, NumPy, pandas, Git and first ML models</span></li>
+                <li><b>2</b><span>Applied ML, tuning and the ShopIQ plan</span></li>
+                <li><b>3</b><span>HTML, CSS and React front ends</span></li>
+                <li><b>4</b><span>Flask, Express, REST APIs and MySQL</span></li>
+                <li><b>5</b><span>Integration, testing and cloud deployment</span></li>
+                <li><b>6</b><span>Stratix Intelligence, the final project</span></li>
+              </ol>
+              <p class="body small">Sixty days in six phases. Every phase added a skill that went straight into the project.</p>
+              <span class="folio">13</span>
+            </div>
+          </div>
+
+          <!-- 14 · AWARD AND LESSONS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">I · Looking back</p>
+              <h3 class="serif-sub">Known limits</h3>
+              <ul class="checks muted">
+                <li>The customer, order and review data is synthetic</li>
+                <li>Sentiment labels are derived from star ratings, not human judgement</li>
+                <li>The action rules have no outcome data to learn from yet</li>
+                <li>The free hosting tier sleeps when idle, so the first request is slow</li>
+              </ul>
+              <h3 class="serif-sub">What I'd improve next</h3>
+              <ul class="checks muted">
+                <li>Learn retention actions from real outcomes, once intervention history exists</li>
+                <li>Train sentiment on varied, human labelled reviews</li>
+                <li>Move to paid hosting and run more than one Gunicorn worker</li>
+              </ul>
+              <div class="award-mini">
+                <figure class="photo mini tilt-l" data-full="assets/album/award-top1.jpg"
+                  data-cap="Certificate of Best Performance, InnoTrack Internship Program 2026.">
+                  <button type="button" class="photo-btn" aria-label="Enlarge: internship performance certificate"><img src="assets/album/award-top1.jpg" width="1319" height="1867" decoding="async" alt="Innolift Ventures certificate of best performance" /></button>
+                </figure>
+                <p class="body small">The internship ended with the Top 1 Performer award of the InnoTrack 2026 program.</p>
+              </div>
+              <span class="folio">14</span>
+            </div>
+          </div>
+
+          <!-- 15 · CHAPTER II -->
+          <div class="page paper chapter" data-page="logipredict">
+            <div class="pg">
+              <p class="eyebrow">Chapter II</p>
+              <span class="numeral">II</span>
+              <h2 class="serif-title xl">LogiPredict AI</h2>
+              <p class="lede">Know which orders will arrive late, <em class="hand-inline">before they leave the warehouse.</em></p>
+              <figure class="photo small tilt-l" data-full="assets/album/logi-overview.jpg"
+                data-cap="Overview: 62,894 historical orders scored at order time, 23,505 of them rated high or critical, and a priority queue of recent risky orders next to what actually happened.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: LogiPredict overview"><img class="crop-top" src="assets/album/logi-overview.jpg" width="1360" height="850" alt="LogiPredict overview dashboard with orders scored, high and critical orders, value at risk and on time rate" /></button>
+              </figure>
+              <dl class="label-card">
+                <div><dt>Type</dt><dd>Personal project, open source under MIT</dd></div>
+                <div><dt>Data</dt><dd>DataCo Smart Supply Chain, 62,894 orders</dd></div>
+                <div><dt>Stack</dt><dd>CatBoost, FastAPI, React, TypeScript, LangGraph, Chroma</dd></div>
+              </dl>
+              <span class="folio">15</span>
+            </div>
+          </div>
+
+          <!-- 16 · LOGIPREDICT BRIEF -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">II · The brief</p>
+              <h3 class="serif-sub">The problem</h3>
+              <p class="body">A delivery promise is made the moment an order is placed. If the order is going to miss it, the useful time to act is before dispatch: pick a faster mode, change the promise, or warn the customer. Carrier tracking only says it was late after the fact.</p>
+              <h3 class="serif-sub">What it does</h3>
+              <ul class="checks">
+                <li>Scores an order and shows what pushes its risk up or down</li>
+                <li>Scores a whole CSV of orders at once, ready to download</li>
+                <li>Lets you browse and filter 62,894 past orders</li>
+                <li>Answers questions in plain English, with sources</li>
+                <li>Searches and cites your own PDF, Markdown or text files</li>
+                <li>Lists recommended actions, such as promises to change before dispatch</li>
+              </ul>
+              <p class="hand margin-note">Built on the public DataCo supply chain dataset (CC BY 4.0), cleaned to one row per order.</p>
+              <span class="folio">16</span>
+            </div>
+          </div>
+
+          <!-- 17 · RISK ASSESSMENT -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">II · Risk assessment</p>
+              <figure class="photo tilt-r" data-full="assets/album/logi-risk.jpg"
+                data-cap="Risk assessment: one order scored before dispatch, with its delay probability, the factors that raise or lower it, and a suggested action.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: risk assessment"><img class="crop-right" src="assets/album/logi-risk.jpg" width="1360" height="850" decoding="async" alt="Risk assessment showing a 97.3 percent delay probability and the factors behind it" /></button>
+                <figcaption class="hand">Every score explains itself</figcaption>
+              </figure>
+              <p class="body">The form asks only for what is known when an order is placed. The result shows the delay probability, a risk level, the factors that raise or lower it, and what to do next.</p>
+              <p class="body">Here, a Same Day order placed at 2 pm scores 97.3%. The model has learned the noon cutoff in the data: Same Day orders placed after midday arrive a day later.</p>
+              <span class="folio">17</span>
+            </div>
+          </div>
+
+          <!-- 18 · ASSISTANT -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">II · The assistant</p>
+              <figure class="photo tilt-l" data-full="assets/album/logi-assistant.jpg"
+                data-cap="The assistant compares shipping modes for one order and cites the order record and the model run it used.">
+                <span class="tape tape-l"></span><span class="tape tape-r"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: shipment assistant"><img class="crop-top" src="assets/album/logi-assistant.jpg" width="1360" height="1000" decoding="async" alt="The assistant answering a question about shipping modes for order 5521, with numbered sources" /></button>
+                <figcaption class="hand">Answers with numbered sources</figcaption>
+              </figure>
+              <p class="body">The assistant is an agent with seven tools. It can look up an order, calculate statistics, run the model, compare shipping modes, search documents or write its own SQL. Its queries are checked first and run on a read only connection with a time limit, so a bad one cannot change the data.</p>
+              <p class="body small">It works without an API key, using simple rules to pick what to look up. With a key it can use Gemini, Groq, OpenAI, Anthropic or a local Ollama model.</p>
+              <span class="folio">18</span>
+            </div>
+          </div>
+
+          <!-- 19 · HOW IT IS BUILT -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">II · How it's built</p>
+              <figure class="print fig-arch">
+                <svg viewBox="0 0 400 176" role="img" aria-labelledby="figArchT">
+                  <title id="figArchT">Architecture: the React dashboard calls FastAPI. FastAPI uses the CatBoost model, the database and a LangGraph agent, and the agent uses the model, the database and document search.</title>
+                  <rect width="400" height="176" fill="#FBF8F1" />
+                  <defs><marker id="arA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#1F5A41" /></marker></defs>
+                  <rect x="12" y="68" width="88" height="40" rx="8" fill="#fff" stroke="#D8CFBC" /><text x="56" y="86" text-anchor="middle" class="fb">React</text><text x="56" y="100" text-anchor="middle" class="fl">DASHBOARD</text>
+                  <path d="M102 88 H128" stroke="#1F5A41" stroke-width="2" marker-end="url(#arA)" />
+                  <rect x="134" y="68" width="80" height="40" rx="8" fill="#1F5A41" /><text x="174" y="93" text-anchor="middle" class="fb" style="fill:#F5F1E6">FastAPI</text>
+                  <path d="M216 80 L250 34" stroke="#1F5A41" stroke-width="2" marker-end="url(#arA)" />
+                  <path d="M216 88 H250" stroke="#1F5A41" stroke-width="2" marker-end="url(#arA)" />
+                  <path d="M216 96 L250 142" stroke="#1F5A41" stroke-width="2" marker-end="url(#arA)" />
+                  <rect x="256" y="14" width="132" height="36" rx="8" fill="#fff" stroke="#D8CFBC" /><text x="322" y="37" text-anchor="middle" class="fb">CatBoost model</text>
+                  <rect x="256" y="70" width="132" height="36" rx="8" fill="#fff" stroke="#D8CFBC" /><text x="322" y="87" text-anchor="middle" class="fb">SQLite or PostgreSQL</text><text x="322" y="99" text-anchor="middle" class="fl">ORDERS</text>
+                  <rect x="256" y="126" width="132" height="36" rx="8" fill="#E7EFE9" stroke="#9DBBA6" /><text x="322" y="143" text-anchor="middle" class="fb">LangGraph agent</text><text x="322" y="155" text-anchor="middle" class="fl">7 TOOLS · DOC SEARCH</text>
+                </svg>
+                <figcaption class="hand">Architecture, from the repository</figcaption>
+              </figure>
+              <p class="body small">The model only sees what is known when an order is placed, 35 predictors in all, so nothing leaks in from after dispatch. It was trained on orders from 2015 and 2016, tuned on early 2017 and tested on everything after that.</p>
+              <p class="body small">I compared five models: a logistic regression baseline, random forest, XGBoost, LightGBM and CatBoost. CatBoost went into the app.</p>
+              <p class="body small">Document search combines vector search (Chroma) with keyword search (BM25), then reranks the results. On 34 test questions, reranking raised answers found in the top five from 82% to 94%. Those questions also guided the tuning, so the number is optimistic.</p>
+              <span class="folio">19</span>
+            </div>
+          </div>
+
+          <!-- 20 · RESULTS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">II · Results, and what they mean</p>
+              <table class="ledger">
+                <caption class="hand">CatBoost on 13,068 orders it had never seen</caption>
+                <tbody>
+                  <tr><th scope="row">ROC AUC</th><td>0.779</td></tr>
+                  <tr><th scope="row">Precision</th><td>90%</td></tr>
+                  <tr><th scope="row">Recall</th><td>59%</td></tr>
+                </tbody>
+              </table>
+              <table class="grid-table">
+                <caption class="hand">Why the numbers look better than they are</caption>
+                <thead><tr><th scope="col">Mode</th><th scope="col">Promised</th><th scope="col">Took</th><th scope="col">Late</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Same Day</th><td>0 days</td><td>0, or 1 after noon</td><td>48%</td></tr>
+                  <tr><th scope="row">First Class</th><td>1 day</td><td>Always 2</td><td>100%</td></tr>
+                  <tr><th scope="row">Second Class</th><td>2 days</td><td>2 to 6</td><td>80%</td></tr>
+                  <tr><th scope="row">Standard Class</th><td>4 days</td><td>2 to 6</td><td>40%</td></tr>
+                </tbody>
+              </table>
+              <div class="note-card">
+                <p class="hand">Honest limit</p>
+                <p class="body small">Within Second and Standard Class, about 80% of orders, delivery times are spread evenly and the model does no better than guessing. It is a good place to explore delay prediction, not a tool to reroute real parcels. That would need live carrier scans, traffic and weather.</p>
+              </div>
+              <span class="folio">20</span>
+            </div>
+          </div>
+
+          <!-- 21 · CHAPTER III -->
+          <div class="page paper chapter" data-page="paper">
+            <div class="pg">
+              <p class="eyebrow">Chapter III</p>
+              <span class="numeral">III</span>
+              <h2 class="serif-title">Explainable sentiment analysis for student mental well being</h2>
+              <p class="lede">Student feedback, read in the context of what it is about, with every prediction explained.</p>
+              <figure class="print fig-flow">
+                <svg viewBox="0 0 560 150" role="img" aria-labelledby="figFlowT">
+                  <title id="figFlowT">The proposed framework: student feedback is preprocessed, paired with its academic aspect, classified by RoBERTa, and returned with an explanation</title>
+                  <rect width="560" height="150" fill="#FBF8F1" />
+                  <defs><marker id="arF" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#1F5A41" /></marker></defs>
+                  <g>
+                    <rect x="8" y="40" width="92" height="56" rx="10" fill="#fff" stroke="#D8CFBC" />
+                    <text x="54" y="64" text-anchor="middle" class="fb">Student</text><text x="54" y="80" text-anchor="middle" class="fb">feedback</text>
+                    <path d="M102 68 H118" stroke="#1F5A41" stroke-width="2" marker-end="url(#arF)" />
+                    <rect x="122" y="40" width="96" height="56" rx="10" fill="#fff" stroke="#D8CFBC" />
+                    <text x="170" y="64" text-anchor="middle" class="fb">Preprocessing</text><text x="170" y="80" text-anchor="middle" class="fl">TRIPLETS</text>
+                    <path d="M220 68 H236" stroke="#1F5A41" stroke-width="2" marker-end="url(#arF)" />
+                    <rect x="240" y="40" width="104" height="56" rx="10" fill="#E7EFE9" stroke="#9DBBA6" />
+                    <text x="292" y="64" text-anchor="middle" class="fb">Aspect ; text</text><text x="292" y="80" text-anchor="middle" class="fl">AWARE INPUT</text>
+                    <path d="M346 68 H362" stroke="#1F5A41" stroke-width="2" marker-end="url(#arF)" />
+                    <rect x="366" y="40" width="84" height="56" rx="10" fill="#1F5A41" />
+                    <text x="408" y="73" text-anchor="middle" class="fb" style="fill:#F5F1E6">RoBERTa</text>
+                    <path d="M452 68 H468" stroke="#1F5A41" stroke-width="2" marker-end="url(#arF)" />
+                    <rect x="472" y="40" width="80" height="56" rx="10" fill="#fff" stroke="#D8CFBC" />
+                    <text x="512" y="64" text-anchor="middle" class="fb">Sentiment</text><text x="512" y="80" text-anchor="middle" class="fl">LIME · SHAP</text>
+                  </g>
+                  <text x="280" y="128" text-anchor="middle" class="fl">NEGATIVE · NEUTRAL · POSITIVE, WITH THE WORDS THAT DROVE THE DECISION</text>
+                </svg>
+                <figcaption class="hand">The framework, redrawn from Fig. 1 of the paper</figcaption>
+              </figure>
+              <dl class="label-card">
+                <div><dt>Venue</dt><dd>ICETCI 2026, Hyderabad · IEEE Xplore</dd></div>
+                <div><dt>Data</dt><dd>1,105 student feedback entries (Kaggle)</dd></div>
+              </dl>
+              <span class="folio">21</span>
+            </div>
+          </div>
+
+          <!-- 22 · PAPER METHOD -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">III · Publication and method</p>
+              <p class="citation">Explainable Transformer Based Sentiment Analysis for Student Mental Well Being Using Aspect Aware Modeling <span>ICETCI 2026, Hyderabad, 19 to 22 August 2026 · IEEE Xplore, pages 1 to 7</span></p>
+              <p class="authors">J. Kiruba, V. Hari, A. Mohamed Imthiyas, A. Salman Maricar, K. Krish Keerthi, A. Noor</p>
+              <h3 class="serif-sub">The idea</h3>
+              <p class="body small">Transformers classify sentiment accurately, but they act as black boxes, which holds them back in sensitive areas like student mental well being. Student comments are also tied to a part of college life, and the same word can mean different things there: "difficult" about teaching is not "difficult" about an examination.</p>
+              <div class="formula"><span class="f-label">Input</span><code>x′ = [ aspect ; feedback text ]</code><span class="f-note">The aspect label is joined to the text before tokenizing.</span></div>
+              <table class="ledger">
+                <caption class="hand">Experimental setup</caption>
+                <tbody>
+                  <tr><th scope="row">Dataset</th><td>1,105 feedback entries across six aspects</td></tr>
+                  <tr><th scope="row">Classes</th><td>808 positive, 150 neutral, 147 negative</td></tr>
+                  <tr><th scope="row">Split (stratified)</th><td>72% train, 8% validation, 20% test</td></tr>
+                  <tr><th scope="row">Fine tuning</th><td>RoBERTa base, 5 epochs, learning rate 2e-5, batch 8</td></tr>
+                  <tr><th scope="row">Compared with</th><td>Logistic regression and text only RoBERTa</td></tr>
+                </tbody>
+              </table>
+              <span class="folio">22</span>
+            </div>
+          </div>
+
+          <!-- 23 · PAPER RESULTS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">III · Results</p>
+              <table class="grid-table score-table">
+                <caption class="hand">Table I · Baseline comparison on the test set</caption>
+                <thead><tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Logistic regression</th><td>0.8280</td><td>0.8199</td><td>0.8280</td><td>0.8078</td></tr>
+                  <tr><th scope="row">RoBERTa, text only</th><td>0.8959</td><td>0.9029</td><td>0.8959</td><td>0.8959</td></tr>
+                  <tr class="best"><th scope="row">RoBERTa, aspect aware</th><td>0.9095</td><td>0.9292</td><td>0.9095</td><td>0.9131</td></tr>
+                </tbody>
+              </table>
+              <p class="body small">RoBERTa beat logistic regression by about 7 points of accuracy, and adding the aspect gave the best scores of the three: 90.95% accuracy and a weighted F1 of 0.9131.</p>
+              <table class="grid-table score-table">
+                <caption class="hand">Table II · Recall and F1 by class, text only → aspect aware</caption>
+                <thead><tr><th scope="col">Class</th><th scope="col">Recall</th><th scope="col">F1</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Positive</th><td>0.94 → 0.95</td><td>0.94 → 0.97</td></tr>
+                  <tr class="best"><th scope="row">Neutral</th><td>0.73 → 0.90</td><td>0.69 → 0.74</td></tr>
+                  <tr><th scope="row">Negative</th><td>0.79 → 0.69</td><td>0.88 → 0.80</td></tr>
+                </tbody>
+              </table>
+              <p class="body small">The biggest gain is on neutral feedback, the hardest class, whose recall rose from 0.73 to 0.90. Negative recall fell from 0.79 to 0.69, so the improvement is not uniform.</p>
+              <span class="folio">23</span>
+            </div>
+          </div>
+
+          <!-- 24 · PAPER CONFUSION AND EXPLANATIONS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">III · Where it errs, and why it decides</p>
+              <figure class="print fig-cm">
+                <div class="cm-pair"><svg viewBox="0 0 236 236" role="img" aria-labelledby="cmAT">
+<title id="cmAT">Text only confusion matrix. Rows are actual classes, columns are predicted. actual neg: 23 predicted neg, 3 predicted neu, 3 predicted pos; actual neu: 0 predicted neg, 22 predicted neu, 8 predicted pos; actual pos: 0 predicted neg, 9 predicted neu, 153 predicted pos</title>
+<rect width="236" height="236" fill="#FBF8F1" />
+<text x="131" y="18" text-anchor="middle" class="fb">Text only</text>
+<text x="131" y="36" text-anchor="middle" class="fl">PREDICTED</text>
+<text x="14" y="119" text-anchor="middle" class="fl" transform="rotate(-90 14 119)">ACTUAL</text>
+<text x="81.0" y="212" text-anchor="middle" class="fl">NEG</text>
+<text x="131.0" y="212" text-anchor="middle" class="fl">NEU</text>
+<text x="181.0" y="212" text-anchor="middle" class="fl">POS</text>
+<text x="48" y="73.0" text-anchor="end" class="fl">NEG</text>
+<rect x="56" y="44" width="50" height="50" rx="4" fill="#A1AEA0" stroke="#B8862F" stroke-width="2" />
+<text x="81.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">23</text>
+<rect x="106" y="44" width="50" height="50" rx="4" fill="#D7D9CD" stroke="#FBF8F1" stroke-width="2" />
+<text x="131.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">3</text>
+<rect x="156" y="44" width="50" height="50" rx="4" fill="#D7D9CD" stroke="#FBF8F1" stroke-width="2" />
+<text x="181.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">3</text>
+<text x="48" y="123.0" text-anchor="end" class="fl">NEU</text>
+<rect x="56" y="94" width="50" height="50" rx="4" fill="#F6F1E6" stroke="#FBF8F1" stroke-width="2" />
+<text x="81.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">0</text>
+<rect x="106" y="94" width="50" height="50" rx="4" fill="#A3AFA2" stroke="#B8862F" stroke-width="2" />
+<text x="131.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">22</text>
+<rect x="156" y="94" width="50" height="50" rx="4" fill="#C4C9BD" stroke="#FBF8F1" stroke-width="2" />
+<text x="181.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">8</text>
+<text x="48" y="173.0" text-anchor="end" class="fl">POS</text>
+<rect x="56" y="144" width="50" height="50" rx="4" fill="#F6F1E6" stroke="#FBF8F1" stroke-width="2" />
+<text x="81.0" y="175.0" text-anchor="middle" class="fm" style="fill:#24302A">0</text>
+<rect x="106" y="144" width="50" height="50" rx="4" fill="#C1C7BA" stroke="#FBF8F1" stroke-width="2" />
+<text x="131.0" y="175.0" text-anchor="middle" class="fm" style="fill:#24302A">9</text>
+<rect x="156" y="144" width="50" height="50" rx="4" fill="#1C4332" stroke="#B8862F" stroke-width="2" />
+<text x="181.0" y="175.0" text-anchor="middle" class="fm" style="fill:#F5F1E6">153</text>
+</svg>
+<svg viewBox="0 0 236 236" role="img" aria-labelledby="cmBT">
+<title id="cmBT">Aspect aware confusion matrix. Rows are actual classes, columns are predicted. actual neg: 20 predicted neg, 8 predicted neu, 1 predicted pos; actual neu: 1 predicted neg, 27 predicted neu, 2 predicted pos; actual pos: 0 predicted neg, 8 predicted neu, 154 predicted pos</title>
+<rect width="236" height="236" fill="#FBF8F1" />
+<text x="131" y="18" text-anchor="middle" class="fb">Aspect aware</text>
+<text x="131" y="36" text-anchor="middle" class="fl">PREDICTED</text>
+<text x="14" y="119" text-anchor="middle" class="fl" transform="rotate(-90 14 119)">ACTUAL</text>
+<text x="81.0" y="212" text-anchor="middle" class="fl">NEG</text>
+<text x="131.0" y="212" text-anchor="middle" class="fl">NEU</text>
+<text x="181.0" y="212" text-anchor="middle" class="fl">POS</text>
+<text x="48" y="73.0" text-anchor="end" class="fl">NEG</text>
+<rect x="56" y="44" width="50" height="50" rx="4" fill="#A7B2A5" stroke="#B8862F" stroke-width="2" />
+<text x="81.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">20</text>
+<rect x="106" y="44" width="50" height="50" rx="4" fill="#C4C9BD" stroke="#FBF8F1" stroke-width="2" />
+<text x="131.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">8</text>
+<rect x="156" y="44" width="50" height="50" rx="4" fill="#E4E3D7" stroke="#FBF8F1" stroke-width="2" />
+<text x="181.0" y="75.0" text-anchor="middle" class="fm" style="fill:#24302A">1</text>
+<text x="48" y="123.0" text-anchor="end" class="fl">NEU</text>
+<rect x="56" y="94" width="50" height="50" rx="4" fill="#E4E3D7" stroke="#FBF8F1" stroke-width="2" />
+<text x="81.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">1</text>
+<rect x="106" y="94" width="50" height="50" rx="4" fill="#9AA89A" stroke="#B8862F" stroke-width="2" />
+<text x="131.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">27</text>
+<rect x="156" y="94" width="50" height="50" rx="4" fill="#DDDDD1" stroke="#FBF8F1" stroke-width="2" />
+<text x="181.0" y="125.0" text-anchor="middle" class="fm" style="fill:#24302A">2</text>
+<text x="48" y="173.0" text-anchor="end" class="fl">POS</text>
+<rect x="56" y="144" width="50" height="50" rx="4" fill="#F6F1E6" stroke="#FBF8F1" stroke-width="2" />
+<text x="81.0" y="175.0" text-anchor="middle" class="fm" style="fill:#24302A">0</text>
+<rect x="106" y="144" width="50" height="50" rx="4" fill="#C4C9BD" stroke="#FBF8F1" stroke-width="2" />
+<text x="131.0" y="175.0" text-anchor="middle" class="fm" style="fill:#24302A">8</text>
+<rect x="156" y="144" width="50" height="50" rx="4" fill="#1B4231" stroke="#B8862F" stroke-width="2" />
+<text x="181.0" y="175.0" text-anchor="middle" class="fm" style="fill:#F5F1E6">154</text>
+</svg></div>
+                <figcaption class="hand">Figs. 2 and 3 of the paper, redrawn · 221 test entries</figcaption>
+              </figure>
+              <p class="body small">Correctly recognised neutral feedback rose from 22 to 27 of 30. The trade off is visible too: 8 negative entries were read as neutral, against 3 before.</p>
+              <h3 class="serif-sub">Explanations</h3>
+              <p class="body small">LIME and SHAP show the model leaning on meaningful words such as good, excellent, improving and waste. "Helps in improving skills" was classed positive with a probability of 0.99, while the ambiguous word "ok" carried almost no weight.</p>
+              <p class="hand margin-note">Next: handle the class imbalance, and extend to multilingual, real time feedback.</p>
+              <span class="folio">24</span>
+            </div>
+          </div>
+
+          <!-- 25 · CHAPTER IV -->
+          <div class="page paper chapter" data-page="awarescore">
+            <div class="pg">
+              <p class="eyebrow">Chapter IV</p>
+              <span class="numeral">IV</span>
+              <h2 class="serif-title">AwareScore</h2>
+              <p class="lede">Beyond simulation: evaluating situational and affective awareness in large language models.</p>
+              <figure class="print fig-radar">
+                <svg viewBox="0 0 360 250" role="img" aria-labelledby="figRadarT">
+                  <title id="figRadarT">Illustration: a three axis chart with situational reasoning, affective inference and self referential consistency, comparing two example model profiles</title>
+                  <rect width="360" height="250" fill="#FBF8F1" />
+                  <g transform="translate(180 138)" fill="none" stroke="#D8CFBC">
+                    <polygon points="0,-90 78,45 -78,45" />
+                    <polygon points="0,-60 52,30 -52,30" />
+                    <polygon points="0,-30 26,15 -26,15" />
+                    <line x1="0" y1="0" x2="0" y2="-90" /><line x1="0" y1="0" x2="78" y2="45" /><line x1="0" y1="0" x2="-78" y2="45" />
+                    <polygon class="rad-a" points="0,-76 52,30 -40,23" fill="rgba(31,90,65,.18)" stroke="#1F5A41" stroke-width="2" />
+                    <polygon class="rad-b" points="0,-44 66,38 -62,36" fill="rgba(184,134,47,.16)" stroke="#B8862F" stroke-width="2" stroke-dasharray="5 4" />
+                  </g>
+                  <text x="180" y="34" text-anchor="middle" class="fb">Situational reasoning</text>
+                  <text x="276" y="204" text-anchor="middle" class="fb">Affective inference</text>
+                  <text x="84" y="204" text-anchor="middle" class="fb">Self referential</text>
+                  <text x="84" y="218" text-anchor="middle" class="fb">consistency</text>
+                  <line x1="16" y1="238" x2="40" y2="238" stroke="#1F5A41" stroke-width="2" /><text x="46" y="242" class="fl">Model A</text><line x1="104" y1="238" x2="128" y2="238" stroke="#B8862F" stroke-width="2" stroke-dasharray="5 4" /><text x="134" y="242" class="fl">Model B</text>
+                </svg>
+                <figcaption class="hand">Illustrative profiles, not reported scores</figcaption>
+              </figure>
+              <span class="folio">25</span>
+            </div>
+          </div>
+
+          <!-- 26 · AWARESCORE DETAILS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">IV · Research</p>
+              <h3 class="serif-sub">The question</h3>
+              <p class="body">Language models can sound aware of a situation, of feelings and of themselves. AwareScore asks whether that holds up when it is measured, or whether it is only convincing text.</p>
+              <h3 class="serif-sub">Three dimensions</h3>
+              <dl class="dims">
+                <div><dt>Situational reasoning</dt><dd>Does the model reason correctly about the context it is placed in?</dd></div>
+                <div><dt>Affective inference</dt><dd>Does it infer the emotions and intent in a scenario?</dd></div>
+                <div><dt>Self referential consistency</dt><dd>Does what it says about itself stay consistent across prompts?</dd></div>
+              </dl>
+              <div class="note-card">
+                <p class="hand">Presented</p>
+                <p class="body small">Abstract presented at the inter university AI Summit on Industry 5.0 2026, Paper ID AIS 067.</p>
+              </div>
+              <span class="folio">26</span>
+            </div>
+          </div>
+
+          <!-- 27 · CHAPTER V -->
+          <div class="page paper chapter" data-page="validator">
+            <div class="pg">
+              <p class="eyebrow">Chapter V</p>
+              <span class="numeral">V</span>
+              <h2 class="serif-title xl">Authenticity Validator</h2>
+              <p class="lede">Checks academic certificates against the records of the institution that issued them.</p>
+              <figure class="photo medium tilt-r" data-full="assets/album/validator-result.jpg"
+                data-cap="A forged certificate. The certificate number is real, but the holder's name differs from the official record, so it is marked in red.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: verification result"><img class="crop-top" src="assets/album/validator-result.jpg" width="800" height="512" decoding="async" alt="Verification result: doesn't match the official record, with the holder's name marked in red on the certificate" /></button>
+                <figcaption class="hand">A real number with the wrong name</figcaption>
+              </figure>
+              <span class="folio">27</span>
+            </div>
+          </div>
+
+          <!-- 28 · VALIDATOR BRIEF -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">V · The brief</p>
+              <h3 class="serif-sub">The problem</h3>
+              <p class="body">Certificates are still verified by hand, and a carefully edited copy can pass a quick look. Here you upload a PDF, scan or phone photo. The app reads it, finds the official record, compares every detail and marks what it found on the document itself.</p>
+              <h3 class="serif-sub">Where it started</h3>
+              <p class="body small">It began as a Smart India Hackathon 2025 project for problem statement SIH25029, Authenticity Validator for Academia. The prototype gave each certificate a genuineness score, and that score ended up adding a forged certificate to its own trusted set. So I rebuilt it around the institution's registry.</p>
+              <h3 class="serif-sub">Three rules</h3>
+              <ol class="rules">
+                <li><b>1</b><span>Only the registry can confirm a certificate. There is no percentage score.</span></li>
+                <li><b>2</b><span>Image analysis can raise doubt, but never settle it.</span></li>
+                <li><b>3</b><span>Verifiers learn whether details match, not what the record says.</span></li>
+              </ol>
+              <span class="folio">28</span>
+            </div>
+          </div>
+
+          <!-- 29 · VERDICTS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">V · Verdicts</p>
+              <table class="grid-table defs">
+                <caption class="hand">Six possible answers</caption>
+                <tbody>
+                  <tr><th scope="row">Confirmed</th><td>The number is on record, and the name and every other readable detail match</td></tr>
+                  <tr><th scope="row">Doesn't match</th><td>The number is real but a detail differs, the QR signature is forged, or the issuer is blocklisted</td></tr>
+                  <tr><th scope="row">Not on record</th><td>The institution has no such number</td></tr>
+                  <tr><th scope="row">Revoked</th><td>Issued, then withdrawn</td></tr>
+                  <tr><th scope="row">Needs review</th><td>Close but not exact, or a seal or line of text looks altered. It goes to the institution</td></tr>
+                  <tr><th scope="row">Can't verify</th><td>The institution isn't registered, or the file can't be read</td></tr>
+                </tbody>
+              </table>
+              <h3 class="serif-sub">Who does what</h3>
+              <ul class="checks">
+                <li>Anyone can check a file or scan a QR code</li>
+                <li>Verifiers, such as employers, check files in bulk</li>
+                <li>Registrars keep their institution's records and decide reviews</li>
+                <li>Administrators approve people and institutions</li>
+              </ul>
+              <span class="folio">29</span>
+            </div>
+          </div>
+
+          <!-- 30 · REGISTRY -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">V · The registry</p>
+              <div class="photo-pair">
+                <figure class="photo tilt-l" data-full="assets/album/validator-import.jpg"
+                  data-cap="Importing records: nothing is saved until the registrar has seen which rows were read and which have problems.">
+                  <span class="corner tl"></span><span class="corner br"></span>
+                  <button type="button" class="photo-btn" aria-label="Enlarge: importing records"><img class="crop-top" src="assets/album/validator-import.jpg" width="800" height="519" decoding="async" alt="Import preview listing rows ready to add and rows with problems" /></button>
+                  <figcaption class="hand">Import with a preview</figcaption>
+                </figure>
+                <figure class="photo tilt-r" data-full="assets/album/validator-overview.jpg"
+                  data-cap="Overview for an institution: results over time, a certificate number reused on three forged copies, and which detail forgers change.">
+                  <span class="corner tr"></span><span class="corner bl"></span>
+                  <button type="button" class="photo-btn" aria-label="Enlarge: institution overview"><img class="crop-top" src="assets/album/validator-overview.jpg" width="800" height="513" decoding="async" alt="Overview with checks over time and certificate numbers being reused" /></button>
+                  <figcaption class="hand">Forgery patterns</figcaption>
+                </figure>
+              </div>
+              <p class="body">Each institution keeps its official records in the app. Registrars import them from Excel or CSV, and nothing is saved until they have seen what was read. They can correct, revoke and issue certificates, and mark genuine seals and signatures to compare against.</p>
+              <p class="body">The overview shows patterns across checks, such as one real certificate number appearing on several forged copies.</p>
+              <span class="folio">30</span>
+            </div>
+          </div>
+
+          <!-- 31 · SECURITY -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">V · Signed and tamper evident</p>
+              <div class="award-row">
+                <figure class="photo portrait tilt-l" data-full="assets/album/validator-scan.jpg"
+                  data-cap="What someone sees after scanning a certificate's QR code: a genuine security code and the signed details to compare with the paper copy.">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  <button type="button" class="photo-btn" aria-label="Enlarge: QR code scan on a phone"><img class="crop-top" src="assets/album/validator-scan.jpg" width="750" height="1624" decoding="async" alt="Phone screen confirming a genuine security code and listing the certificate details" /></button>
+                </figure>
+                <div>
+                  <h3 class="serif-sub">Signed QR codes</h3>
+                  <p class="body small">Institutions can issue certificates with a QR code that only they can sign. Scanning it shows the signed details. A code can be copied onto someone else's certificate, so the details have to match too.</p>
+                </div>
+              </div>
+              <h3 class="serif-sub">Security</h3>
+              <ul class="checks muted">
+                <li>Each institution has its own Ed25519 key for its QR codes and record history</li>
+                <li>Every record change is linked to the one before, so direct database edits are detected</li>
+                <li>Signing keys and uploads are encrypted, and uploads are deleted after 90 days</li>
+                <li>Documents are read on the server and never sent to another service</li>
+              </ul>
+              <span class="folio">31</span>
+            </div>
+          </div>
+
+          <!-- 32 · ACCURACY AND LIMITS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">V · Measured, with limits</p>
+              <p class="body small"><b>Bad photos.</b> 14 certificates, each damaged 10 ways (tilted, rotated, shrunk, blurred): 140 checks and 0 wrong verdicts. Badly blurred ones went to review instead of getting a guess.</p>
+              <table class="ledger">
+                <caption class="hand">Edited text detection, 60 certificates</caption>
+                <tbody>
+                  <tr><th scope="row">Unedited files</th><td>0 of 120 flagged</td></tr>
+                  <tr><th scope="row">Edited, PNG or high quality JPEG</th><td>95% flagged</td></tr>
+                  <tr><th scope="row">Edited, JPEG quality 85</th><td>32% flagged</td></tr>
+                  <tr><th scope="row">Edited, JPEG quality 75</th><td>20% flagged</td></tr>
+                </tbody>
+              </table>
+              <p class="body small">It misses most edits once a file is compressed again, as messaging apps do. That is why image checks are only supporting evidence.</p>
+              <h3 class="serif-sub">Known limits</h3>
+              <ul class="checks muted">
+                <li>Reads Latin script only, not Hindi or regional scripts yet</li>
+                <li>Not connected to DigiLocker or any government database</li>
+                <li>A genuine certificate shown by the wrong person still passes</li>
+              </ul>
+              <span class="folio">32</span>
+            </div>
+          </div>
+
+          <!-- 33 · IN PROGRESS -->
+          <div class="page paper" data-page="inprogress">
+            <div class="pg">
+              <p class="eyebrow">Chapter VI</p>
+              <h2 class="serif-title">Still developing</h2>
+              <p class="body">One project is in progress. Its page is saved for the photos.</p>
+              <div class="empty-row single">
+                <div class="mount-empty">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  <i class="ph ph-flag-checkered" aria-hidden="true"></i>
+                  <p class="hand">F1 strategy simulation</p>
+                </div>
+              </div>
+              <p class="hand margin-note center">Photos to be added once the repository and demo are published.</p>
+              <span class="folio">33</span>
+            </div>
+          </div>
+
+          <!-- 34 · INSIDE BACK COVER -->
+          <div class="page endpaper" data-density="hard" data-page="contact">
+            <div class="pg">
+              <div class="pocket">
+                <div class="contact-card">
+                  <p class="cc-kicker">Thank you for turning the pages</p>
+                  <p class="cc-name">Mohamed Imthiyas A</p>
+                  <p class="cc-role">AI and Data Science · Chennai, India</p>
+                  <a href="mailto:mohamedimthiyas065@gmail.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i>mohamedimthiyas065@gmail.com</a>
+                  <a href="https://github.com/MdImthiyazhue" target="_blank" rel="noreferrer"><i class="ph ph-github-logo" aria-hidden="true"></i>github.com/MdImthiyazhue</a>
+                  <a href="https://linkedin.com/in/mohamedimthiyas" target="_blank" rel="noreferrer"><i class="ph ph-linkedin-logo" aria-hidden="true"></i>linkedin.com/in/mohamedimthiyas</a>
+                </div>
+                <div class="pocket-front"><span>Contact</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 35 · BACK COVER -->
+          <div class="page cover cover-back" data-density="hard">
+            <div class="pg">
+              <span class="metal mc-tl"></span><span class="metal mc-tr"></span><span class="metal mc-bl"></span><span class="metal mc-br"></span>
+              <div class="cover-frame back">
+                <span class="foil foil-mono">MI</span>
+                <p class="foil foil-sub">Think deeply. Build deliberately.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button type="button" class="ctl" id="prevBtn" aria-label="Previous page"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+      <div class="counter" aria-live="polite"><span id="counter">Front cover</span><span class="counter-hint" id="hint">Use the arrow keys or the buttons</span></div>
+      <button type="button" class="ctl ctl-next" id="nextBtn" aria-label="Next page"><span id="nextLabel">Open the album</span><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+      <button type="button" class="ctl ctl-read" id="readBtn" aria-label="Read these pages at full size"><i class="ph ph-magnifying-glass-plus" aria-hidden="true"></i><span>Read</span></button>
+    </div>
+    <noscript><p class="noscript">The album needs JavaScript to turn its pages.</p></noscript>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close"><i class="ph ph-x" aria-hidden="true"></i></button>
+    <figure>
+      <img id="lbImg" src="data:," alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </dialog>
+
+  <dialog class="reader" id="reader" aria-label="Reading view">
+    <div class="reader-bar">
+      <span id="readerTitle">Reading view</span>
+      <button type="button" class="lb-close" id="readerClose" aria-label="Close reading view"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="reader-body" id="readerBody"></div>
+  </dialog>
+
+  <script src="https://unpkg.com/page-flip@2.0.7/dist/js/page-flip.browser.js" defer></script>
+  <script src="album.js" defer></script>
+</body>
+
+</html>
