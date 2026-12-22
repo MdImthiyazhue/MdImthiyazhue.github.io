@@ -38,7 +38,7 @@
       <button type="button" data-goto="21">Paper</button>
       <button type="button" data-goto="25">AwareScore</button>
       <button type="button" data-goto="27">Validator</button>
-      <button type="button" data-goto="33">In progress</button>
+      <button type="button" data-goto="33">Pitwall</button>
     </nav>
   </header>
 
@@ -96,7 +96,7 @@
                 <li><button type="button" data-goto="21"><span class="toc-n">III</span><span class="toc-t">Explainable sentiment analysis<small>Paper · ICETCI 2026 · IEEE Xplore</small></span><span class="toc-dots"></span><span class="toc-p">21</span></button></li>
                 <li><button type="button" data-goto="25"><span class="toc-n">IV</span><span class="toc-t">AwareScore<small>Evaluating awareness in language models</small></span><span class="toc-dots"></span><span class="toc-p">25</span></button></li>
                 <li><button type="button" data-goto="27"><span class="toc-n">V</span><span class="toc-t">Authenticity Validator<small>Certificate verification against official records</small></span><span class="toc-dots"></span><span class="toc-p">27</span></button></li>
-                <li><button type="button" data-goto="33"><span class="toc-n">VI</span><span class="toc-t">Still developing<small>Work in progress and contact</small></span><span class="toc-dots"></span><span class="toc-p">33</span></button></li>
+                <li><button type="button" data-goto="33"><span class="toc-n">VI</span><span class="toc-t">Pitwall<small>Formula 1 race analysis, asked in plain English</small></span><span class="toc-dots"></span><span class="toc-p">33</span></button></li>
               </ol>
               <p class="hand toc-note">Screenshots come from the applications themselves. Drawn figures are labelled as illustrations.</p>
               <span class="folio">2</span>
@@ -834,25 +834,144 @@
             </div>
           </div>
 
-          <!-- 33 · IN PROGRESS -->
-          <div class="page paper" data-page="inprogress">
+          <!-- 33 · CHAPTER VI -->
+          <div class="page paper chapter" data-page="pitwall">
             <div class="pg">
               <p class="eyebrow">Chapter VI</p>
-              <h2 class="serif-title">Still developing</h2>
-              <p class="body">One project is in progress. Its page is saved for the photos.</p>
-              <div class="empty-row single">
-                <div class="mount-empty">
-                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                  <i class="ph ph-flag-checkered" aria-hidden="true"></i>
-                  <p class="hand">F1 strategy simulation</p>
-                </div>
-              </div>
-              <p class="hand margin-note center">Photos to be added once the repository and demo are published.</p>
+              <span class="numeral">VI</span>
+              <h2 class="serif-title xl">Pitwall</h2>
+              <p class="lede">Ask anything about a Formula 1 race, <em class="hand-inline">and see the data behind the answer.</em></p>
+              <figure class="photo small tilt-l" data-full="assets/album/pitwall-racehub.jpg"
+                data-cap="Race hub: the 2026 Abu Dhabi Grand Prix summarised from timing data, with the winner, margin, fastest lap, neutralisations and podium.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: Pitwall race hub"><img src="assets/album/pitwall-racehub.jpg" width="1280" height="800" decoding="async" alt="Pitwall race hub for the 2026 Abu Dhabi Grand Prix, with a written summary, key numbers and the podium" /></button>
+              </figure>
+              <dl class="label-card">
+                <div><dt>Type</dt><dd>Personal project, public on GitHub</dd></div>
+                <div><dt>Data</dt><dd>OpenF1 timing, Jolpica, FIA rules and stewards' decisions, 2023 onwards</dd></div>
+                <div><dt>Stack</dt><dd>Python, FastAPI, pandas, statsmodels, React, TypeScript, Plotly, Gemini</dd></div>
+              </dl>
               <span class="folio">33</span>
             </div>
           </div>
 
-          <!-- 34 · INSIDE BACK COVER -->
+          <!-- 34 · PITWALL BRIEF -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · The brief</p>
+              <h3 class="serif-sub">The problem</h3>
+              <p class="body">After a race, fans ask simple questions. Why did one driver lose to another? What did that pit stop cost? Was the penalty fair? The answers are spread across timing data, tyre behaviour and the rulebook, and slower laps mislead: fuel burn, a rubbering in track and traffic change lap times as much as the tyres do.</p>
+              <h3 class="serif-sub">What it does</h3>
+              <ul class="checks">
+                <li>Answers questions in plain English, with the chart that supports the answer</li>
+                <li>Turns every analysis into a dashboard for any session since 2023</li>
+                <li>Splits a gap between two drivers into its causes, lap by lap</li>
+                <li>Explains penalties with the rule, the stewards' reasoning and similar past cases</li>
+                <li>Tracks the season: standings, teammate battles and tyre wear by circuit</li>
+                <li>Exports any answer or conversation as a self contained HTML report</li>
+              </ul>
+              <p class="hand margin-note">Unofficial, and not associated with Formula 1. New data appears about an hour after each session.</p>
+              <span class="folio">34</span>
+            </div>
+          </div>
+
+          <!-- 35 · ASK PITWALL -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · Asking Pitwall</p>
+              <figure class="photo medium tilt-r" data-full="assets/album/pitwall-ask.jpg"
+                data-cap="Ask Pitwall explaining why Russell finished behind Antonelli in Abu Dhabi 2026. This answer came from the built in engine, with no language model involved.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: Ask Pitwall"><img src="assets/album/pitwall-ask.jpg" width="1280" height="800" decoding="async" alt="Ask Pitwall answering why Russell lost to Antonelli in Abu Dhabi, with the gap, pit stops, better pit windows and tyre wear per stint" /></button>
+                <figcaption class="hand">Answered without any language model</figcaption>
+              </figure>
+              <ol class="rules">
+                <li><b>1</b><span><strong>Plan.</strong> The language model reads the question and picks which analyses to run.</span></li>
+                <li><b>2</b><span><strong>Compute.</strong> Pitwall runs them on timing data, tyre models, the rulebook and stewards' decisions.</span></li>
+                <li><b>3</b><span><strong>Write.</strong> The model writes the answer from those results only.</span></li>
+                <li><b>4</b><span><strong>Verify.</strong> Every number is checked against Pitwall's results, and a sentence with a number it did not produce is removed.</span></li>
+              </ol>
+              <p class="body small">Without a Gemini key, or when the model is down, a built in engine answers on its own.</p>
+              <span class="folio">35</span>
+            </div>
+          </div>
+
+          <!-- 36 · TELEMETRY -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · Telemetry</p>
+              <figure class="photo tilt-l" data-full="assets/album/pitwall-telemetry.jpg"
+                data-cap="Telemetry from the 2026 Abu Dhabi Grand Prix: Verstappen's lap 36 against Piastri's lap 37, with speed, the gap between them, throttle, brake, gear and RPM, and every turn marked.">
+                <span class="tape tape-l"></span><span class="tape tape-r"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: telemetry comparison"><img src="assets/album/pitwall-telemetry.jpg" width="1280" height="800" decoding="async" alt="Speed, gap, throttle, brake and gear traces for Verstappen and Piastri on one lap of Yas Marina" /></button>
+                <figcaption class="hand">Verstappen against Piastri, turn by turn</figcaption>
+              </figure>
+              <p class="body">Ask for a lap and Pitwall lines up two drivers' speed, throttle, brake, gear and RPM by distance, marks every turn and plots the time gap between them. A track map shows who was quicker in each of 25 mini sectors.</p>
+              <p class="body small">Questions can be precise, such as only speed and brake through turns 1 and 2. Telemetry is sampled about four times a second, so braking points are good to roughly 15 metres either way.</p>
+              <span class="folio">36</span>
+            </div>
+          </div>
+
+          <!-- 37 · STRATEGY COST -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · Why a strategy cost time</p>
+              <figure class="photo medium tilt-r" data-full="assets/album/pitwall-strategy.jpg"
+                data-cap="Strategy cost: Russell's 7.3 second gap to Antonelli in Abu Dhabi 2026, split into the start, pit stops, neutralised laps, base pace, tyre age, compound choice, traffic and an unexplained part. The parts add up to the real gap.">
+                <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: strategy cost breakdown"><img src="assets/album/pitwall-strategy.jpg" width="1280" height="800" decoding="async" alt="A bar chart splitting Russell's 7.3 second gap to Antonelli into start, pit stops, pace, tyre age, compound, traffic and unexplained time" /></button>
+                <figcaption class="hand">A 7.3 second gap, split into its causes</figcaption>
+              </figure>
+              <div class="formula"><span class="f-label">Race model</span><code>lap time = driver + lap + compound + compound × tyre age + following</code><span class="f-note">The lap term takes in fuel burn, track evolution and weather, so no fuel load has to be assumed.</span></div>
+              <p class="body small">Every legal one and two stop plan is then priced from the field's wear rates, compound pace and the real cost of stopping on each lap. The best plan is shown as an upper bound, because it ignores track position.</p>
+              <span class="folio">37</span>
+            </div>
+          </div>
+
+          <!-- 38 · THE 2026 SEASON -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · What the 2026 season showed</p>
+              <figure class="photo medium tilt-l" data-full="assets/album/pitwall-season.jpg"
+                data-cap="Tyre wear by circuit across all 23 races of 2026: 17,564 clean laps modelled, a median green flag pit stop of 23.5 seconds and a median cost of 0.28 seconds a lap for running within one second of another car.">
+                <span class="tape"></span>
+                <button type="button" class="photo-btn" aria-label="Enlarge: 2026 tyre study"><img src="assets/album/pitwall-season.jpg" width="1280" height="800" decoding="async" alt="Season tyre study: hardest and easiest circuits on tyres, and key numbers from 23 races" /></button>
+                <figcaption class="hand">23 races, 17,564 clean laps</figcaption>
+              </figure>
+              <p class="body small"><b>Fuel burn hides tyre wear.</b> As fuel burns and the track grips up, a car gets about 0.05 seconds a lap faster, roughly what the tyres lose. Raw lap times can stay flat while the tyres wear.</p>
+              <p class="body small"><b>The circuit matters more than the compound.</b> Median wear was almost the same for soft, medium and hard, but differed tenfold between tracks, from Barcelona down to Canada.</p>
+              <p class="body small"><b>Timing makes a stop cheap.</b> A stop under a virtual safety car saved about six seconds, but only when made before it ended.</p>
+              <span class="folio">38</span>
+            </div>
+          </div>
+
+          <!-- 39 · DATA AND LIMITS -->
+          <div class="page paper">
+            <div class="pg">
+              <p class="eyebrow">VI · Checked, with limits</p>
+              <h3 class="serif-sub">Data problems found and fixed</h3>
+              <ul class="checks">
+                <li>Rebuilt OpenF1's tyre stints, checked against all 688 stationary stops of 2026</li>
+                <li>Matched pit records listed on the wrong lap to in laps by timestamp</li>
+                <li>Detected red flags from message text when the flag field was empty</li>
+                <li>Cross checked every race with Jolpica: in Australia, 98% of 1,003 laps matched to the millisecond</li>
+              </ul>
+              <h3 class="serif-sub">Known limits</h3>
+              <ul class="checks muted">
+                <li>Drivers save tyres on purpose, so measured wear is partly a choice</li>
+                <li>Energy harvesting and Overtake Mode change lap times without any tyre effect</li>
+                <li>Tyre temperatures and pressures are not public, so they are inferred from lap times</li>
+                <li>Races with more than 20% wet laps are kept out of the wear comparisons</li>
+              </ul>
+              <div class="note-card">
+                <p class="hand">Tested</p>
+                <p class="body small">76 automated tests cover the pipeline, the analyses and the AI path, and none of them touch the network.</p>
+              </div>
+              <span class="folio">39</span>
+            </div>
+          </div>
+
+          <!-- 40 · INSIDE BACK COVER -->
           <div class="page endpaper" data-density="hard" data-page="contact">
             <div class="pg">
               <div class="pocket">
@@ -869,7 +988,7 @@
             </div>
           </div>
 
-          <!-- 35 · BACK COVER -->
+          <!-- 41 · BACK COVER -->
           <div class="page cover cover-back" data-density="hard">
             <div class="pg">
               <span class="metal mc-tl"></span><span class="metal mc-tr"></span><span class="metal mc-bl"></span><span class="metal mc-br"></span>

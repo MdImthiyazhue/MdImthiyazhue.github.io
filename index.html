@@ -80,7 +80,7 @@
               album</a>
           </div>
           <ul class="hero-proof hero-fade" style="--d:520ms">
-            <li class="caption-1"><i class="ph ph-stack" aria-hidden="true"></i>Three AI products, built end to end</li>
+            <li class="caption-1"><i class="ph ph-stack" aria-hidden="true"></i>Four AI products, built end to end</li>
             <li class="caption-1"><i class="ph ph-seal-check" aria-hidden="true"></i>Published on IEEE Xplore</li>
             <li class="caption-1"><i class="ph ph-graduation-cap" aria-hidden="true"></i>CGPA 9.4 / 10</li>
           </ul>
@@ -169,6 +169,11 @@
           <p class="caption-3 news-label">Highlights</p>
           <ul>
             <li>
+              <span class="news-kind caption-3"><i class="ph ph-flag-checkered" aria-hidden="true"></i>Project</span>
+              <p class="body-6">Finished <strong>Pitwall</strong>, which answers questions about any Formula 1 race
+                with charts and telemetry computed from official timing data.</p>
+            </li>
+            <li>
               <span class="news-kind caption-3"><i class="ph ph-rocket-launch" aria-hidden="true"></i>Project</span>
               <p class="body-6">Released <strong>LogiPredict AI</strong>, which predicts late deliveries before
                 dispatch and answers questions about shipments with cited sources.</p>
@@ -182,11 +187,6 @@
               <span class="news-kind caption-3"><i class="ph ph-presentation-chart" aria-hidden="true"></i>Talk</span>
               <p class="body-6">Presented <strong>AwareScore</strong>, an LLM evaluation framework, at the AI Summit on
                 Industry 5.0 2026.</p>
-            </li>
-            <li>
-              <span class="news-kind caption-3"><i class="ph ph-scan" aria-hidden="true"></i>Project</span>
-              <p class="body-6">Rebuilt the <strong>Authenticity Validator</strong>, which checks academic
-                certificates against the issuing institution's own records.</p>
             </li>
           </ul>
         </div>
@@ -302,11 +302,56 @@
           </article>
         </div>
 
+        <div class="reveal">
+          <article class="featured featured-pitwall">
+            <div class="project-visual">
+              <figure class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span class="caption-5">pitwall · strategy cost</span>
+                </div>
+                <div class="browser-shot browser-shot-wide">
+                  <img src="assets/album/pitwall-strategy.jpg" width="1280" height="800" loading="lazy"
+                    alt="Pitwall splitting Russell's 7.3 second gap to Antonelli in Abu Dhabi 2026 into start, pit stops, pace, tyre age, compound, traffic and unexplained time" />
+                </div>
+              </figure>
+              <div class="float-chip fc-a caption-3" aria-hidden="true"><i class="ph ph-check-circle"></i>Every number
+                checked before it is shown</div>
+              <div class="float-chip fc-b caption-3" aria-hidden="true"><i class="ph ph-flag-checkered"></i>All 23
+                races of 2026 studied</div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="caption-3">03 · Race data analysis and AI assistant</span>
+                <span class="status caption-3"><i></i>Open source</span>
+              </div>
+              <h3 class="heading-3">Pitwall</h3>
+              <p class="body-3">Ask anything about a Formula 1 race and get a written answer with the chart and
+                telemetry behind it, computed from official timing data. A language model only reads the question
+                and words the result. Pitwall does the analysis and checks every number in the answer against its
+                own results.</p>
+              <dl class="metrics">
+                <div><dt class="caption-5">Races in the tyre study</dt><dd class="heading-5">23</dd></div>
+                <div><dt class="caption-5">Clean laps modelled</dt><dd class="heading-5">17,564</dd></div>
+                <div><dt class="caption-5">Seasons of data</dt><dd class="heading-5">2023 on</dd></div>
+                <div><dt class="caption-5">Automated tests</dt><dd class="heading-5">76</dd></div>
+              </dl>
+              <p class="stack caption-3">Python · FastAPI · pandas · statsmodels · React · TypeScript · Plotly · Gemini</p>
+              <div class="project-actions">
+                <a class="btn btn-primary button-md magnetic" href="album.html#pitwall">Read the case study <i
+                    class="ph ph-book-open" aria-hidden="true"></i></a>
+                <a class="link-quiet button-md" href="https://github.com/MdImthiyazhue/Pitwall" target="_blank"
+                  rel="noreferrer">Repository <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
         <div class="project-grid">
           <div class="reveal">
             <article class="project-card tilt" data-tilt="6">
               <div class="project-top">
-                <span class="caption-3">03 · LLM evaluation research</span>
+                <span class="caption-3">04 · LLM evaluation research</span>
                 <i class="ph ph-brain project-icon" aria-hidden="true"></i>
               </div>
               <div class="visual visual-orbit" aria-hidden="true">
@@ -329,7 +374,7 @@
           <div class="reveal" style="--d:120ms">
             <article class="project-card tilt" data-tilt="6">
               <div class="project-top">
-                <span class="caption-3">04 · Document verification</span>
+                <span class="caption-3">05 · Document verification</span>
                 <i class="ph ph-scan project-icon" aria-hidden="true"></i>
               </div>
               <div class="visual visual-doc" aria-hidden="true">
@@ -351,16 +396,6 @@
                     aria-hidden="true"></i></a>
               </div>
             </article>
-          </div>
-        </div>
-
-        <div class="reveal">
-          <div class="coming">
-            <p class="caption-3">Currently building</p>
-            <ul class="tags">
-              <li class="caption-1">F1 strategy simulation</li>
-            </ul>
-            <p class="caption-2">A full write up will be added once its repository and demo are published.</p>
           </div>
         </div>
 
@@ -580,8 +615,8 @@
             <div class="interest tilt" data-tilt="10">
               <span class="interest-icon"><i class="ph ph-flag-checkered" aria-hidden="true"></i></span>
               <h3 class="heading-6">Motorsports</h3>
-              <p class="body-6">Race strategy, telemetry and performance analysis. It is where my F1 strategy simulation
-                started.</p>
+              <p class="body-6">Race strategy, telemetry and performance analysis. It is where Pitwall, my Formula 1
+                analysis app, started.</p>
             </div>
           </div>
           <div class="reveal" style="--d:100ms">

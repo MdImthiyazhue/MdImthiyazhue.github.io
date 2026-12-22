@@ -22,7 +22,7 @@
   var sidePrev = $('#sidePrev');
   var sideNext = $('#sideNext');
 
-  var anchors = { contents: 2, stratix: 3, logipredict: 15, paper: 21, awarescore: 25, validator: 27, inprogress: 33, contact: 34 };
+  var anchors = { contents: 2, stratix: 3, logipredict: 15, paper: 21, awarescore: 25, validator: 27, pitwall: 33, inprogress: 33, contact: 40 };
   var startKey = (location.hash || '').replace('#', '');
 
   var chapters = [
@@ -33,9 +33,9 @@
     { from: 21, to: 24, name: 'Chapter III · The paper', key: 'paper' },
     { from: 25, to: 26, name: 'Chapter IV · AwareScore', key: 'awarescore' },
     { from: 27, to: 32, name: 'Chapter V · Authenticity Validator', key: 'validator' },
-    { from: 33, to: 33, name: 'Chapter VI · Still developing', key: 'inprogress' },
-    { from: 34, to: 34, name: 'Contact', key: 'contact' },
-    { from: 35, to: 35, name: 'Back cover' }
+    { from: 33, to: 39, name: 'Chapter VI · Pitwall', key: 'pitwall' },
+    { from: 40, to: 40, name: 'Contact', key: 'contact' },
+    { from: 41, to: 41, name: 'Back cover' }
   ];
 
   function chapterOf(i) {

@@ -683,6 +683,8 @@ p { text-wrap: pretty; }
 .featured-flip .project-visual { order: 2; }
 .featured-flip .project-body { padding: 16px 0 16px 16px; }
 .featured-flip .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.featured-pitwall { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); margin-top: 24px; }
+.featured-pitwall .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .browser-shot-wide { aspect-ratio: 1360 / 850; }
 .browser-shot-wide img { transform: none; }
 
